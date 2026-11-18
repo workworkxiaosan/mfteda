@@ -1,6 +1,14 @@
-# Wikipedia 英文 AfC 草稿：Draft:MFTEDA（待人工提交）
+# Wikipedia 英文 AfC 草稿：Draft:MFTEDA（已提交審核）
 
-> 狀態：**待人工提交**（2026-11-14 嘗試通過 MediaWiki API 匿名創建被攔截）
+> 狀態：✅ **已提交 AfC 審核**（2026-11-19，經內置瀏覽器以用戶維基賬號「綠馬甲先生」提交）
+>
+> - 草稿頁：https://en.wikipedia.org/wiki/Draft:MFTEDA （已進入 AfC 審核佇列，提交時前方約 4,158 份待審，官方提示可能需時 2 個月或以上）
+> - 討論頁：https://en.wikipedia.org/wiki/Draft_talk:MFTEDA （含 {{connected contributor|綠馬甲先生}} 利益關聯申報）
+> - 提交版本在 2026-11-14 草稿基礎上補入**成立日期 2020-09-25**（來源：澳門特區公報第 41/2020 期第二組，2020-10-07 出版，第二公證署證明書，檔案編號 2020/ASS/M4 之 226 號），infobox 加 `formation = {{Start date|2020|09|25|df=y}}`，History 段加兩句（含章程「高端智庫研究機構」定位）。
+> - 注意事項：討論頁首次提交因含 MFTEDA@163.com 被編輯過濾器（email 過濾）攔截，改用不含郵箱地址的版本後保存成功；**維基頁面不要寫郵箱地址**。
+> - 以下為 2026-11-14 的原始草稿與歷史記錄。
+>
+> 歷史：2026-11-14 嘗試通過 MediaWiki API 匿名創建被攔截
 >
 > 攔截原因：en.wikipedia.org 對本機出口 IP 實施登出編輯限流，API 返回
 > `acct_creation_throttle_throttle_hit-temp`（"We are temporarily limiting logged-out editing from
