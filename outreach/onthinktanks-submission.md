@@ -1,8 +1,8 @@
 # On Think Tanks (OTTD) 收錄申請 — 英文申請郵件草稿
 
-- **狀態**：待郵件發送（2026-11-14 起草）
+- **狀態**：✅ **已發送**（2026-11-18，經 macOS Mail.app 自秘書處輔助郵箱 heiman222@hotmail.com 發出，已在發件箱確認；郵件正文已註明回覆請寄 MFTEDA@163.com）
 - **收件人**：ottd@onthinktanks.org（OTTD 官方目錄聯繫郵箱，見 https://onthinktanks.org/about-the-directory/ 與「Add your think tank」表單說明文字）
-- **發件人**：MFTEDA@163.com
+- **發件人**：heiman222@hotmail.com（代 MFTEDA 秘書處；MFTEDA@163.com 暫無 SMTP/網頁登錄通道）
 
 ## 為什麼走郵件而非公開表單直交（調研結論）
 
@@ -56,5 +56,6 @@ MFTEDA@163.com | https://mfteda.org
 
 ## 發送後跟進
 
-- OTTD 團隊表示審核「can take up to a month」，一個月無回覆可發跟進郵件至同一郵箱。
+- 已於 2026-11-18 發送。OTTD 團隊表示審核「can take up to a month」，**2026-12-18 後仍無回覆**可發跟進郵件至同一郵箱。
 - 收錄後可用 [Update your profile](https://airtable.com/app5Tu5McTOQC3pYw/shraWmAKwiySd9ZBk) 表單更新資料（同樣無需賬號）。
+- 注意：回覆可能寄到 heiman222@hotmail.com（發出郵箱），需留意該郵箱收件箱。
