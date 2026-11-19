@@ -1,12 +1,16 @@
-# Wikipedia 英文 AfC 草稿：Draft:MFTEDA（已提交審核）
+# Wikipedia 英文 AfC 草稿：Draft:Macao Financial Technology and Education Development Association（被拒後已補強重新送審）
 
-> 狀態：✅ **已提交 AfC 審核**（2026-11-19，經內置瀏覽器以用戶維基賬號「綠馬甲先生」提交）
+> 狀態：🔄 **第二次送審排隊中**（2026-11-19 03:21 UTC，經內置瀏覽器以用戶維基維基賬號「綠馬甲先生」提交；提交時官方提示前方約 4,190 份待審，可能需時 2 個月或以上）
 >
-> - 草稿頁：https://en.wikipedia.org/wiki/Draft:MFTEDA （已進入 AfC 審核佇列，提交時前方約 4,158 份待審，官方提示可能需時 2 個月或以上）
-> - 討論頁：https://en.wikipedia.org/wiki/Draft_talk:MFTEDA （含 {{connected contributor|綠馬甲先生}} 利益關聯申報）
-> - 提交版本在 2026-11-14 草稿基礎上補入**成立日期 2020-09-25**（來源：澳門特區公報第 41/2020 期第二組，2020-10-07 出版，第二公證署證明書，檔案編號 2020/ASS/M4 之 226 號），infobox 加 `formation = {{Start date|2020|09|25|df=y}}`，History 段加兩句（含章程「高端智庫研究機構」定位）。
-> - 注意事項：討論頁首次提交因含 MFTEDA@163.com 被編輯過濾器（email 過濾）攔截，改用不含郵箱地址的版本後保存成功；**維基頁面不要寫郵箱地址**。
-> - 以下為 2026-11-14 的原始草稿與歷史記錄。
+> - 現行草稿頁：https://en.wikipedia.org/wiki/Draft:Macao_Financial_Technology_and_Education_Development_Association （舊標題 Draft:MFTEDA 已為重定向；討論頁同名，含 {{connected contributor|綠馬甲先生}} 利益關聯申報）
+> - **第一次送審結果（2026-11-18 18:16 UTC，提交後約 10 分鐘）**：審稿員 DoubleGrazing 以「Primary sources do not establish notability per WP:ORG」**拒絕**（declined，可修改後再送），草稿同時被移動至全稱標題。
+> - **2026-11-19 補強內容**（針對拒稿理由＋中文名稱校對）：
+>   1. 中文名稱逐字比對澳門特區公報第 41/2020 期第二組（2020-10-07，第二公證署證明書，檔案 2020/ASS/M4 第 226 號）：「澳門財經科技與教育發展學會」**與登記原文完全一致、無錯漏**；但 en.wiki 的 {{zh}}/{{lang-zh}} 模板強制簡體在前，不符 MOS:ZH（澳門條目應繁體優先），首段已改用僅繁體的 {{zh|t=澳門財經科技與教育發展學會}}。
+>   2. 新增獨立第三方來源：濠江日報兩篇（2026-04-10 就業指導培訓講座 https://www.houkongdailynews.com/instantNews/148011 ；2026-08-27 楊誠「減震墊」專訪 https://www.houkongdailynews.com/instantNews/156431 ）、澳門會展經濟報（2026-11-04 光大證券國際聯合主辦金融科技論壇＋啟動「澳門金融科技分析競賽」 http://www.macaucee.com.mo/content.asp?id=121973 ）、立法會議員官方名單（gov.mo，確認黃家倫議員身份）。
+>   3. infobox 加榮譽會長 Vong Ka Lon（注意：macaucee 報道誤寫「創會會長」，以官網新聞「榮譽會長」為準）；地址改為葡文正名 Rua Marginal do Lago Nam Van；分類加 Organizations established in 2020 / 2020 establishments in Macau。
+>   4. 發佈後經 MediaWiki API（maxage=0 繞過 CDN 緩存）拉取已發佈 wikitext 與本地定稿逐字節 diff，僅 subst 展開與文末換行兩處預期差異，**內容零偏差**（macaodaily 標題「澳門立戰略支點」用字正確，無「支支」筆誤）。
+> - 注意事項：討論頁首次提交因含 MFTEDA@163.com 被編輯過濾器（email 過濾）攔截，改用不含郵箱地址的版本後保存成功；**維基頁面不要寫郵箱地址**。macaodaily.com 對 curl 一律 404（反爬，真實瀏覽器可正常訪問），引用保留 URL 並加 |page=A16。
+> - 若再被退回：按 WP:ORG 續補第三方報道後再送審；新來源須先核實刊名/日期/內容（curl 查不到的站用真實瀏覽器）。
 >
 > 歷史：2026-11-14 嘗試通過 MediaWiki API 匿名創建被攔截
 >
