@@ -1,6 +1,6 @@
 # Wikipedia 英文 AfC 草稿：Draft:Macao Financial Technology and Education Development Association（被拒後已補強重新送審）
 
-> 狀態：🔄 **第二次送審排隊中**（2026-11-19 03:21 UTC，經內置瀏覽器以用戶維基維基賬號「綠馬甲先生」提交；提交時官方提示前方約 4,190 份待審，可能需時 2 個月或以上）
+> 狀態：❌ **第二次被拒（2026-11-19 03:37 UTC）**——第二次送審提交後僅 16 分鐘，即被以「ai — Submission appears to be a large language model output」拒絕，審稿員認定文本疑似 LLM 生成。**下一步：按反饋做人工風格重寫**（刪減宣介語氣與模板化句式、保留已核實事實與獨立來源、段落長短交錯）後第三次送審；兩次均為 declined（非 rejected），可繼續修改再送。
 >
 > - 現行草稿頁：https://en.wikipedia.org/wiki/Draft:Macao_Financial_Technology_and_Education_Development_Association （舊標題 Draft:MFTEDA 已為重定向；討論頁同名，含 {{connected contributor|綠馬甲先生}} 利益關聯申報）
 > - **第一次送審結果（2026-11-18 18:16 UTC，提交後約 10 分鐘）**：審稿員 DoubleGrazing 以「Primary sources do not establish notability per WP:ORG」**拒絕**（declined，可修改後再送），草稿同時被移動至全稱標題。
