@@ -2932,7 +2932,1000 @@ NEWS_WX = [{'slug': 'beijing-fql-national-day-2025',
               'caption': {'zh-TW': '「星火」大賽二等獎獎盃',
                           'zh-CN': '“星火”大赛二等奖奖杯',
                           'en': 'The second prize trophy of the “Spark” competition',
-                          'pt': 'O troféu do segundo prémio do concurso «Faísca»'}}]}]
+                          'pt': 'O troféu do segundo prémio do concurso «Faísca»'}}]},
+ {'slug': 'mif-seven-cooperation-agreements',
+  'date': '2026-10-27',
+  'category': {'zh-TW': '學會動態', 'zh-CN': '学会动态', 'en': 'Association News', 'pt': 'Notícias da Associação'},
+  'title': {'zh-TW': 'MIF簽署七項合作協議\u3000攜手企業拓展海外市場新版圖',
+            'zh-CN': 'MIF签署七项合作协议\u3000携手企业拓展海外市场新版图',
+            'en': 'Seven Cooperation Agreements Signed at MIF, Partnering with Enterprises to Expand Overseas Markets',
+            'pt': 'MFTEDA Assina Sete Acordos de Cooperação na MIF para Expandir Mercados Internacionais com Empresas'},
+  'excerpt': {'zh-TW': '學會攜手澳門數字創新協會於第三十一屆MIF展會現場與七家企業簽署合作協議，涵蓋企業出海一站式服務、人工智能與大數據、醫療科技、智能建造等領域，推動對接葡語、西語、法語和「一帶一路」沿線市場。',
+              'zh-CN': '学会携手澳门数字创新协会于第三十一届MIF展会现场与七家企业签署合作协议，涵盖企业出海一站式服务、人工智能与大数据、医疗科技、智能建造等领域，推动对接葡语、西语、法语和「一带一路」沿线市场。',
+              'en': 'MFTEDA, together with the Macao Digital Innovation Association, signed cooperation agreements '
+                    'with seven enterprises at the 31st Macao International Trade and Investment Fair (MIF), covering '
+                    'one-stop overseas expansion services, AI and big data, medical technology and intelligent '
+                    'construction.',
+              'pt': 'A MFTEDA, em conjunto com a Associação de Inovação Digital de Macau, assinou acordos de '
+                    'cooperação com sete empresas na 31.ª Feira Internacional de Macau (MIF), abrangendo serviços '
+                    'integrais de internacionalização, IA e big data, tecnologia médica e construção inteligente.'},
+  'source': {'name': {'zh-TW': 'MFTEDA微信公眾號',
+                      'zh-CN': 'MFTEDA微信公众号',
+                      'en': 'MFTEDA WeChat Official Account',
+                      'pt': 'Conta Oficial do WeChat da MFTEDA'},
+             'url': 'https://mp.weixin.qq.com/s/Pl1f8DYa-T-lVmiqwflQnQ'},
+  'body': {'zh-TW': ['為進一步發揮澳門聯通內地與國際市場的平台作用，助力科技企業協同「拼船出海」，澳門財經科技與教育發展學會攜手澳門數字創新協會，於10月22日在第三十一屆澳門國際貿易投資展覽會（MIF）展會現場，與七家企業簽署合作協議。合作涵蓋企業出海一站式服務、人工智能與大數據、醫療科技、智能建造、汽車零部件裝備及產業投資等領域，推動澳門及內地優質產品、技術與服務對接葡語、西語、法語和「一帶一路」沿線國家和地區市場。',
+                     '簽約儀式上，澳門財經科技與教育發展學會會長、澳門數字創新協會理事長楊誠代表澳門數字創新協會，與五家企業代表簽署合作協議：與澳門海易通達科技有限公司簽署《「澳門出海」一站式解決方案推廣合作協議》，為企業提供主體設立、合規管理、跨境結算及市場對接等支援；與中盛國際實業集團有限公司簽署《汽車球籠防塵罩專用吹塑機開發及海外推廣服務協議》，共同推動裝備研發及海外市場推廣；與Beroni '
+                     'Group '
+                     'Limited簽署《藥妝及醫療科技產品引進及推廣合作協議》，促進相關產品引進、推廣與市場合作；與科伊思（杭州）人工智能科技有限公司簽署《「人工智能產品」國際市場推廣合作協議》，以及與中光集團（長春）有限責任公司簽署《中光集團（長春）產業投資合作協議》，從技術應用、國際推廣及產業投資等層面完善企業出海服務鏈條。',
+                     '另兩項協議由澳門財經科技與教育發展學會理事長宋薇代表簽署，包括與上海商湯智能科技有限公司簽署《商湯小浣熊OPC人才孵化中心澳門站合作協議》，以及與數智建造（廣東橫琴）科技有限公司簽署《中國基建企業出海數字化應用系統培訓及科研合作協議》，進一步拓展人工智能人才培育、初創項目孵化及基建數字化科研合作。',
+                     '當前，澳門正全面落實「三五」規劃部署，數字科技是四大新興產業的重點方向。本次簽約亦與澳門「三五」規劃的產業部署緊密銜接，通過出海服務、智能建造、人才孵化等內容，進一步串聯成果轉化、跨境服務、資本對接與國際市場開拓，為澳門培育新產業、新動能提供項目支撐。同時，持續升級中國與葡語國家商貿合作服務平台功能，發揮澳門作為中外經貿往來「精準聯繫人」的角色。',
+                     '本次集中簽約是澳門財經科技與教育發展學會作為數字財經專業社團踐行「研發在內地、轉化在澳門、服務通全球」定位的務實成果，也是發揮澳門自由港、單獨關稅區及中葡平台優勢，服務國家高水平對外開放的具體行動。協會助力內地企業經澳門出海時完成「文化適配」，獲得詢盤和海外訂單，該路徑將降低跨境信任傳遞成本，亦會大幅增強中國企業出海的信心。',
+                     '簽約的內地企業表示，澳門背靠祖國、聯通世界，兼具自由港、單獨關稅區及中葡商貿合作服務平台等優勢，有條件建設世界級經貿合作平台。企業若能落戶澳門，便可藉助其國際化平台加快成果轉化及產業化發展。各企業希望用好澳門平台，緊跟國家重大戰略方向，與協會攜手幫助更多企業順利進入國際市場，讓中國品牌獲得全球消費者的認可與好評。',
+                     '下一步，澳門財經科技與教育發展學會將聯同合作各方建立常態化聯絡及項目跟進機制，圍繞主體設立、產品認證、知識產權佈局、人才培訓及市場推廣等環節提供對接服務，並依託政策空間，推動協議由合作共識轉化為落地項目，逐步構建「內地研發—澳門轉化—全球銷售」的出海模式，讓更多企業從澳門啟航，拓展海外市場新版圖。'],
+           'zh-CN': ['为进一步发挥澳门联通内地与国际市场的平台作用，助力科技企业协同「拼船出海」，澳门财经科技与教育发展学会携手澳门数字创新协会，于10月22日在第三十一届澳门国际贸易投资展览会（MIF）展会现场，与七家企业签署合作协议。合作涵盖企业出海一站式服务、人工智能与大数据、医疗科技、智能建造、汽车零部件装备及产业投资等领域，推动澳门及内地优质产品、技术与服务对接葡语、西语、法语和「一带一路」沿线国家和地区市场。',
+                     '签约仪式上，澳门财经科技与教育发展学会会长、澳门数字创新协会理事长杨诚代表澳门数字创新协会，与五家企业代表签署合作协议：与澳门海易通达科技有限公司签署《「澳门出海」一站式解决方案推广合作协议》，为企业提供主体设立、合规管理、跨境结算及市场对接等支援；与中盛国际实业集团有限公司签署《汽车球笼防尘罩专用吹塑机开发及海外推广服务协议》，共同推动装备研发及海外市场推广；与Beroni '
+                     'Group '
+                     'Limited签署《药妆及医疗科技产品引进及推广合作协议》，促进相关产品引进、推广与市场合作；与科伊思（杭州）人工智能科技有限公司签署《「人工智能产品」国际市场推广合作协议》，以及与中光集团（长春）有限责任公司签署《中光集团（长春）产业投资合作协议》，从技术应用、国际推广及产业投资等层面完善企业出海服务链条。',
+                     '另两项协议由澳门财经科技与教育发展学会理事长宋薇代表签署，包括与上海商汤智能科技有限公司签署《商汤小浣熊OPC人才孵化中心澳门站合作协议》，以及与数智建造（广东横琴）科技有限公司签署《中国基建企业出海数字化应用系统培训及科研合作协议》，进一步拓展人工智能人才培育、初创项目孵化及基建数字化科研合作。',
+                     '当前，澳门正全面落实「三五」规划部署，数字科技是四大新兴产业的重点方向。本次签约亦与澳门「三五」规划的产业部署紧密衔接，通过出海服务、智能建造、人才孵化等内容，进一步串联成果转化、跨境服务、资本对接与国际市场开拓，为澳门培育新产业、新动能提供项目支撑。同时，持续升级中国与葡语国家商贸合作服务平台功能，发挥澳门作为中外经贸往来「精准联系人」的角色。',
+                     '本次集中签约是澳门财经科技与教育发展学会作为数字财经专业社团践行「研发在内地、转化在澳门、服务通全球」定位的务实成果，也是发挥澳门自由港、单独关税区及中葡平台优势，服务国家高水平对外开放的具体行动。协会助力内地企业经澳门出海时完成「文化适配」，获得询盘和海外订单，该路径将降低跨境信任传递成本，亦会大幅增强中国企业出海的信心。',
+                     '签约的内地企业表示，澳门背靠祖国、联通世界，兼具自由港、单独关税区及中葡商贸合作服务平台等优势，有条件建设世界级经贸合作平台。企业若能落户澳门，便可借助其国际化平台加快成果转化及产业化发展。各企业希望用好澳门平台，紧跟国家重大战略方向，与协会携手帮助更多企业顺利进入国际市场，让中国品牌获得全球消费者的认可与好评。',
+                     '下一步，澳门财经科技与教育发展学会将联同合作各方建立常态化联络及项目跟进机制，围绕主体设立、产品认证、知识产权布局、人才培训及市场推广等环节提供对接服务，并依托政策空间，推动协议由合作共识转化为落地项目，逐步构建「内地研发—澳门转化—全球销售」的出海模式，让更多企业从澳门启航，拓展海外市场新版图。'],
+           'en': ["To further leverage Macao's role as a platform connecting the Chinese mainland with international "
+                  'markets and help technology enterprises "set sail together", the Macao Financial Technology and '
+                  'Education Development Association (MFTEDA), together with the Macao Digital Innovation Association, '
+                  'signed cooperation agreements with seven enterprises on 22 October at the 31st Macao International '
+                  'Trade and Investment Fair (MIF). The cooperation covers one-stop overseas expansion services, '
+                  'artificial intelligence and big data, medical technology, intelligent construction, automotive '
+                  'parts equipment and industrial investment, channelling quality products, technologies and services '
+                  'from Macao and the mainland towards Portuguese-, Spanish- and French-speaking markets and countries '
+                  'and regions along the Belt and Road.',
+                  'At the signing ceremony, Yang Cheng, President of MFTEDA and Chairman of the Macao Digital '
+                  'Innovation Association, signed five agreements on behalf of the latter: with Macao NexMatrix '
+                  'Technology Co., Ltd. on promoting a one-stop "Go Global via Macao" solution covering incorporation, '
+                  'compliance, cross-border settlement and market matching; with Zhongsheng International Industrial '
+                  'Group Co., Ltd. on the development and overseas promotion of blow moulding machines for automotive '
+                  'CV-joint dust covers; with Beroni Group Limited on the introduction and promotion of cosmeceutical '
+                  'and medical technology products; with Keyisi (Hangzhou) Artificial Intelligence Technology Co., '
+                  'Ltd. on international promotion of AI products; and with Zhongguang Group (Changchun) Co., Ltd. on '
+                  'industrial investment cooperation—completing the overseas expansion service chain across technology '
+                  'application, international promotion and industrial investment.',
+                  'Two further agreements were signed by Song Wei, Secretary-General of MFTEDA: with Shanghai '
+                  'SenseTime Intelligent Technology Co., Ltd. on the SenseTime Raccoon OPC Talent Incubation Center '
+                  'Macao Station, and with Shuzhi Construction (Guangdong Hengqin) Technology Co., Ltd. on training '
+                  'and research cooperation in digital application systems for Chinese infrastructure enterprises '
+                  'going global, further expanding AI talent cultivation, startup incubation and research cooperation '
+                  'in infrastructure digitalisation.',
+                  'Macao is currently implementing its third five-year development plan, in which digital technology '
+                  'is a priority among the four emerging industries. The signings dovetail with this industrial '
+                  'deployment, linking commercialisation of research, cross-border services, capital matching and '
+                  'international market development, and providing project support for cultivating new industries and '
+                  'new growth drivers in Macao, while continuously upgrading the function of the '
+                  'China–Portuguese-speaking Countries Commercial and Trade Cooperation Service Platform and '
+                  'reinforcing Macao\'s role as a "precision connector" in China–world economic exchanges.',
+                  "The collective signing is a pragmatic outcome of MFTEDA's positioning as a professional "
+                  'digital-finance association—"R&D on the mainland, commercialisation in Macao, services reaching the '
+                  'world"—and a concrete step to serve the nation\'s high-level opening-up by drawing on Macao\'s '
+                  'advantages as a free port, a separate customs territory and the China–PSCs platform. By helping '
+                  'mainland enterprises complete "cultural adaptation" when going global via Macao, and by securing '
+                  'enquiries and overseas orders, this pathway reduces the cost of cross-border trust transmission and '
+                  "greatly strengthens Chinese enterprises' confidence in expanding abroad.",
+                  'The mainland enterprises that signed noted that Macao, backed by the motherland and connected to '
+                  'the world, combines the advantages of a free port, a separate customs territory and the China–PSCs '
+                  'commercial platform, and is well placed to become a world-class economic and trade cooperation '
+                  'platform. Enterprises based in Macao can use its internationalised platform to accelerate '
+                  'commercialisation and industrialisation. They expressed the hope of making good use of the Macao '
+                  'platform, aligned with national strategies, to help more enterprises enter international markets '
+                  'smoothly and win global recognition for Chinese brands.',
+                  'Going forward, MFTEDA will work with all partners to establish standing liaison and project '
+                  'follow-up mechanisms, providing matching services across incorporation, product certification, '
+                  'intellectual property layout, talent training and market promotion. Drawing on available policy '
+                  'space, it will turn cooperative consensus into concrete projects and gradually build a "mainland '
+                  'R&D—Macao commercialisation—global sales" pathway, enabling more enterprises to set sail from Macao '
+                  'and expand into new overseas markets.'],
+           'pt': ['Para reforçar o papel de Macau como plataforma de ligação entre o interior da China e os mercados '
+                  'internacionais e ajudar as empresas tecnológicas a "zarpar em conjunto", a Associação de '
+                  'Desenvolvimento de Finanças, Tecnologia e Educação de Macau (MFTEDA), em conjunto com a Associação '
+                  'de Inovação Digital de Macau, assinou no dia 22 de outubro, no recinto da 31.ª Feira Internacional '
+                  'de Macau (MIF), acordos de cooperação com sete empresas. A cooperação abrange serviços integrais de '
+                  'internacionalização, inteligência artificial e big data, tecnologia médica, construção inteligente, '
+                  'equipamentos de componentes automóveis e investimento industrial, promovendo a ligação de produtos, '
+                  'tecnologias e serviços de qualidade de Macau e do interior da China aos mercados lusófonos, '
+                  'hispanófonos e francófonos e aos países e regiões ao longo da iniciativa «Uma Faixa, Uma Rota».',
+                  'Na cerimónia de assinatura, Yang Cheng, presidente da MFTEDA e da Associação de Inovação Digital de '
+                  'Macau, assinou em nome desta última cinco acordos: com a Macao NexMatrix Technology Co., Ltd. para '
+                  'a promoção da solução integral «Internacionalização via Macau», cobrindo constituição de entidades, '
+                  'gestão de conformidade, liquidação transfronteiriça e ligação a mercados; com a Zhongsheng '
+                  'International Industrial Group Co., Ltd. para o desenvolvimento e promoção internacional de '
+                  'máquinas de moldagem por sopro para coberturas de juntas homocinéticas; com a Beroni Group Limited '
+                  'para a introdução e promoção de produtos cosmecêuticos e de tecnologia médica; com a Keyisi '
+                  '(Hangzhou) Artificial Intelligence Technology Co., Ltd. para a promoção internacional de produtos '
+                  'de IA; e com a Zhongguang Group (Changchun) Co., Ltd. para cooperação em investimento industrial — '
+                  'completando a cadeia de serviços de internacionalização.',
+                  'Outros dois acordos foram assinados por Song Wei, secretária-geral da MFTEDA: com a Shanghai '
+                  'SenseTime Intelligent Technology Co., Ltd. para o Centro de Incubação de Talentos OPC SenseTime '
+                  'Raccoon — Estação de Macau, e com a Shuzhi Construction (Guangdong Hengqin) Technology Co., Ltd. '
+                  'para formação e cooperação científica em sistemas de aplicação digital para empresas chinesas de '
+                  'infraestruturas em internacionalização, ampliando a formação de talentos em IA, a incubação de '
+                  'projetos emergentes e a cooperação científica na digitalização de infraestruturas.',
+                  'Macau implementa atualmente o seu terceiro plano quinquenal, no qual a tecnologia digital é uma '
+                  'prioridade entre as quatro indústrias emergentes. As assinaturas articulam-se com essa orientação '
+                  'industrial, ligando a valorização de resultados científicos, serviços transfronteiriços, captação '
+                  'de capital e abertura de mercados internacionais, apoiando o cultivo de novas indústrias e motores '
+                  'de crescimento em Macau, e reforçando o papel da Plataforma de Serviços de Cooperação Comercial '
+                  'entre a China e os Países de Língua Portuguesa e de Macau como «contacto de precisão» nas trocas '
+                  'económicas entre a China e o mundo.',
+                  'Esta ronda de assinaturas é um resultado pragmático do posicionamento da MFTEDA como associação '
+                  'profissional de finanças digitais — «I&D no interior da China, valorização em Macau, serviços para '
+                  'o mundo» — e uma ação concreta ao serviço da abertura de alto nível do país, aproveitando as '
+                  'vantagens de Macau como porto franco, território aduaneiro separado e plataforma sino-lusófona. Ao '
+                  'ajudar as empresas do interior a concluir a «adaptação cultural» na sua internacionalização via '
+                  'Macau e a obter consultas e encomendas do exterior, este percurso reduz o custo de transmissão de '
+                  'confiança transfronteiriça e reforça a confiança das empresas chinesas na expansão além-fronteiras.',
+                  'As empresas signatárias do interior da China assinalaram que Macau, apoiada pela pátria e ligada ao '
+                  'mundo, conjuga as vantagens de porto franco, território aduaneiro separado e plataforma '
+                  'sino-lusófona, reunindo condições para construir uma plataforma de cooperação económica de nível '
+                  'mundial. Ao estabelecer-se em Macau, uma empresa pode acelerar a valorização e industrialização dos '
+                  'seus resultados através desta plataforma internacionalizada. As empresas esperam fazer bom uso da '
+                  'plataforma de Macau, alinhadas com as estratégias nacionais, para ajudar mais empresas a entrar nos '
+                  'mercados internacionais e conquistar o reconhecimento dos consumidores globais para as marcas '
+                  'chinesas.',
+                  'Numa próxima etapa, a MFTEDA estabelecerá com os parceiros mecanismos permanentes de contacto e '
+                  'acompanhamento de projetos, prestando serviços de ligação nas áreas de constituição de entidades, '
+                  'certificação de produtos, proteção de propriedade intelectual, formação de talentos e promoção de '
+                  'mercado, e, com base no espaço político disponível, transformará o consenso de cooperação em '
+                  'projetos concretos, construindo gradualmente um modelo de internacionalização «I&D no interior da '
+                  'China — valorização em Macau — vendas globais», para que mais empresas partam de Macau rumo a novos '
+                  'mercados internacionais.']},
+  'images': [{'file': 'mif-seven-cooperation-agreements-1.webp',
+              'after': 1,
+              'caption': {'zh-TW': '第三十一屆MIF展會現場簽約儀式',
+                          'zh-CN': '第三十一届MIF展会现场签约仪式',
+                          'en': 'Signing ceremony at the 31st MIF',
+                          'pt': 'Cerimónia de assinatura na 31.ª MIF'}},
+             {'file': 'mif-seven-cooperation-agreements-2.webp',
+              'after': 2,
+              'caption': {'zh-TW': '與澳門海易通達科技有限公司簽署合作協議',
+                          'zh-CN': '与澳门海易通达科技有限公司签署合作协议',
+                          'en': 'Signing with Macao NexMatrix Technology Co., Ltd.',
+                          'pt': 'Assinatura com a Macao NexMatrix Technology Co., Ltd.'}},
+             {'file': 'mif-seven-cooperation-agreements-3.webp',
+              'after': 3,
+              'caption': {'zh-TW': '與科伊思（杭州）人工智能科技有限公司簽署合作協議',
+                          'zh-CN': '与科伊思（杭州）人工智能科技有限公司签署合作协议',
+                          'en': 'Signing with Keyisi (Hangzhou) Artificial Intelligence Technology Co., Ltd.',
+                          'pt': 'Assinatura com a Keyisi (Hangzhou) Artificial Intelligence Technology Co., Ltd.'}},
+             {'file': 'mif-seven-cooperation-agreements-4.webp',
+              'after': 5,
+              'caption': {'zh-TW': '澳門數字創新協會MIF展位合影',
+                          'zh-CN': '澳门数字创新协会MIF展位合影',
+                          'en': "Group photo at the Macao Digital Innovation Association's MIF booth",
+                          'pt': 'Fotografia de grupo no stand da Associação de Inovação Digital de Macau na MIF'}}]},
+ {'slug': 'yang-cheng-nansha-cppcc-member',
+  'date': '2026-10-28',
+  'category': {'zh-TW': '學會動態', 'zh-CN': '学会动态', 'en': 'Association News', 'pt': 'Notícias da Associação'},
+  'title': {'zh-TW': '一橋連穗澳，履職啟新程——會長楊誠出任廣州市南沙區政協委員',
+            'zh-CN': '一桥连穗澳，履职启新程——会长杨诚出任广州市南沙区政协委员',
+            'en': 'A Bridge Linking Guangzhou and Macao: President Yang Cheng Appointed Member of the Nansha District '
+                  'CPPCC',
+            'pt': 'Uma Ponte entre Cantão e Macau: o Presidente Yang Cheng Torna-se Membro da CCPPC do Distrito de '
+                  'Nansha'},
+  'excerpt': {'zh-TW': '會長楊誠博士經協商成為新一屆廣州市南沙區政協委員，開啟五年履職工作，將圍繞財經科技、教育發展、穗澳青年交流等領域深入調研、積極建言。',
+              'zh-CN': '会长杨诚博士经协商成为新一届广州市南沙区政协委员，开启五年履职工作，将围绕财经科技、教育发展、穗澳青年交流等领域深入调研、积极建言。',
+              'en': 'MFTEDA President Dr. Yang Cheng has been appointed a member of the new term of the Nansha '
+                    'District CPPCC in Guangzhou, beginning five years of service focused on financial technology, '
+                    'education and Guangzhou–Macao youth exchange.',
+              'pt': 'O presidente da MFTEDA, Dr. Yang Cheng, tornou-se membro do novo mandato da Conferência '
+                    'Consultiva Política do Povo Chinês (CCPPC) do distrito de Nansha, em Cantão, iniciando cinco anos '
+                    'de funções dedicadas à tecnologia financeira, à educação e ao intercâmbio de jovens entre Cantão '
+                    'e Macau.'},
+  'source': {'name': {'zh-TW': 'MFTEDA微信公眾號',
+                      'zh-CN': 'MFTEDA微信公众号',
+                      'en': 'MFTEDA WeChat Official Account',
+                      'pt': 'Conta Oficial do WeChat da MFTEDA'},
+             'url': 'https://mp.weixin.qq.com/s/RPuWB7urSxkctYIVKW9D-g'},
+  'body': {'zh-TW': ['近日，中國人民政治協商會議第五屆廣州市南沙區委員會第一次會議勝利召開。會上，澳門財經科技與教育發展學會會長楊誠博士經協商成為新一屆南沙區政協委員，正式開啟為期五年的履職工作。這是穗澳兩地深化合作、人才互通的又一佳話，也是對楊誠博士多年來推動澳門與內地財經、科技、教育交流的充分肯定。',
+                     '深耕財經科技，情繫灣區教育',
+                     '楊誠博士畢業於澳門科技大學，獲工商管理博士學位，是專業財富管理師（CFMP）。他曾任職於境外知名金融機構，擔任私人銀行家，參與多家上市企業的股權激勵計劃與ESOP項目；2017年起投身創業，經營跨境電商、人力資源與顧問諮詢等業務，積累了豐富的實務經驗。',
+                     '作為學者型企業家，他的研究方向聚焦人民幣國際化、數字化運營與跨境財稅教育，先後為澳門理工大學、廣州大學等高校提供教學服務，並受聘為北京師範大學灣區國際商學院校外導師。他還組織編著了澳門首部稅法知識讀本、《愛國者治澳是「一國兩制」最低要求》等書籍，以筆墨踐行愛國愛澳初心。',
+                     '以學會為橋，促穗澳交融',
+                     '楊誠博士所領導的澳門財經科技與教育發展學會，是澳門財經科技領域的專業學會。學會遵循國家戰略部署，積極融入粵港澳大灣區，立足澳門，以高端智庫研究機構的方式推動財經科技與教育發展。',
+                     '多年來，學會活躍在內地與澳門交流合作的第一線：組織北京交流團走進海澱、到訪中國社會科學院，與吉林外國語大學、長春電子科技學院等多所高校簽署戰略合作協議，在學術研究、人才培養、校際合作等方面碩果累累。楊誠博士本人亦身兼澳門博士智庫副理事長、澳門「吉星工程」執委會主席等多職，始終以行動搭建澳門青年與祖國大陸之間的溝通橋樑。',
+                     '當選政協委員：榮譽更是責任',
+                     '南沙，地處粵港澳大灣區地理幾何中心，是《廣州南沙深化面向世界的粵港澳全面合作總體方案》（《南沙方案》）承載的國家重大戰略性平台，也是穗澳合作的前沿陣地。澳門委員在此履職，正可發揮「雙重積極作用」，把澳門所長與南沙所需緊密對接。',
+                     '未來五年，楊誠博士表示，將圍繞財經科技、教育發展、穗澳青年交流等領域深入調研、積極建言。發揮專業優勢，為南沙跨境金融、財稅制度創新貢獻「澳門智慧」；依託學會平台，推動更多澳門青年走進南沙、讀懂灣區、融入國家發展大局；聚焦教育合作，促進穗澳兩地高校與智庫資源對接，助力產學研深度融合。',
+                     '一紙委員證，五年為民情',
+                     '從濠江之畔到蕉門河邊，變的是履職的舞台，不變的是愛國愛澳、服務灣區的赤子之心。讓我們共同期待楊誠委員在新的崗位上履職盡責、不負重託，為南沙開發開放和穗澳深度合作寫下濃墨重彩的一筆！'],
+           'zh-CN': ['近日，中国人民政治协商会议第五届广州市南沙区委员会第一次会议胜利召开。会上，澳门财经科技与教育发展学会会长杨诚博士经协商成为新一届南沙区政协委员，正式开启为期五年的履职工作。这是穗澳两地深化合作、人才互通的又一佳话，也是对杨诚博士多年来推动澳门与内地财经、科技、教育交流的充分肯定。',
+                     '深耕财经科技，情系湾区教育',
+                     '杨诚博士毕业于澳门科技大学，获工商管理博士学位，是专业财富管理师（CFMP）。他曾任职于境外知名金融机构，担任私人银行家，参与多家上市企业的股权激励计划与ESOP项目；2017年起投身创业，经营跨境电商、人力资源与顾问咨询等业务，积累了丰富的实务经验。',
+                     '作为学者型企业家，他的研究方向聚焦人民币国际化、数字化运营与跨境财税教育，先后为澳门理工大学、广州大学等高校提供教学服务，并受聘为北京师范大学湾区国际商学院校外导师。他还组织编著了澳门首部税法知识读本、《爱国者治澳是「一国两制」最低要求》等书籍，以笔墨践行爱国爱澳初心。',
+                     '以学会为桥，促穗澳交融',
+                     '杨诚博士所领导的澳门财经科技与教育发展学会，是澳门财经科技领域的专业学会。学会遵循国家战略部署，积极融入粤港澳大湾区，立足澳门，以高端智库研究机构的方式推动财经科技与教育发展。',
+                     '多年来，学会活跃在内地与澳门交流合作的第一线：组织北京交流团走进海淀、到访中国社会科学院，与吉林外国语大学、长春电子科技学院等多所高校签署战略合作协议，在学术研究、人才培养、校际合作等方面硕果累累。杨诚博士本人亦身兼澳门博士智库副理事长、澳门「吉星工程」执委会主席等多职，始终以行动搭建澳门青年与祖国大陆之间的沟通桥梁。',
+                     '当选政协委员：荣誉更是责任',
+                     '南沙，地处粤港澳大湾区地理几何中心，是《广州南沙深化面向世界的粤港澳全面合作总体方案》（《南沙方案》）承载的国家重大战略性平台，也是穗澳合作的前沿阵地。澳门委员在此履职，正可发挥「双重积极作用」，把澳门所长与南沙所需紧密对接。',
+                     '未来五年，杨诚博士表示，将围绕财经科技、教育发展、穗澳青年交流等领域深入调研、积极建言。发挥专业优势，为南沙跨境金融、财税制度创新贡献「澳门智慧」；依托学会平台，推动更多澳门青年走进南沙、读懂湾区、融入国家发展大局；聚焦教育合作，促进穗澳两地高校与智库资源对接，助力产学研深度融合。',
+                     '一纸委员证，五年为民情',
+                     '从濠江之畔到蕉门河边，变的是履职的舞台，不变的是爱国爱澳、服务湾区的赤子之心。让我们共同期待杨诚委员在新的岗位上履职尽责、不负重托，为南沙开发开放和穗澳深度合作写下浓墨重彩的一笔！'],
+           'en': ["The first session of the fifth Nansha District Committee of the Chinese People's Political "
+                  'Consultative Conference (CPPCC) in Guangzhou was recently convened. At the session, Dr. Yang Cheng, '
+                  'President of the Macao Financial Technology and Education Development Association, was appointed a '
+                  'member of the new-term Nansha District CPPCC, formally beginning five years of service—another fine '
+                  "chapter in Guangzhou–Macao cooperation and talent mobility, and a full recognition of Dr. Yang's "
+                  'years of work promoting financial, technological and educational exchanges between Macao and the '
+                  'mainland.',
+                  'Deep roots in financial technology, devotion to Greater Bay Area education',
+                  'Dr. Yang Cheng graduated from the Macao University of Science and Technology with a Doctor of '
+                  'Business Administration and is a Certified Financial Management Professional (CFMP). He previously '
+                  'worked at a well-known overseas financial institution as a private banker, taking part in equity '
+                  'incentive schemes and ESOP projects for several listed companies. Since 2017 he has been an '
+                  'entrepreneur in cross-border e-commerce, human resources and consulting, accumulating rich '
+                  'practical experience.',
+                  'As a scholar-entrepreneur, his research focuses on the internationalisation of the renminbi, '
+                  'digital operations and cross-border fiscal and tax education. He has taught at Macao Polytechnic '
+                  'University and Guangzhou University, and serves as an external mentor at the Bay Area International '
+                  "Business School of Beijing Normal University. He also organised the compilation of Macao's first "
+                  'tax law knowledge reader and of books such as "Patriots Governing Macao Is the Minimum Requirement '
+                  'of \'One Country, Two Systems\'", giving written expression to his commitment to loving the country '
+                  'and Macao.',
+                  'The association as a bridge between Guangzhou and Macao',
+                  "The MFTEDA, led by Dr. Yang, is a professional association in Macao's financial technology field. "
+                  'Following national strategic deployment, it integrates actively into the Guangdong–Hong Kong–Macao '
+                  'Greater Bay Area and, based in Macao, advances financial technology and education in the manner of '
+                  'a high-end think tank.',
+                  'Over the years, the association has been active on the front line of mainland–Macao exchange: it '
+                  'organised Beijing study tours to Haidian and the Chinese Academy of Social Sciences, and signed '
+                  'strategic cooperation agreements with Jilin International Studies University, Changchun College of '
+                  'Electronic Technology and other universities, yielding rich results in academic research, talent '
+                  'cultivation and inter-university cooperation. Dr. Yang himself also serves as Vice-Chairman of the '
+                  'Macao Doctors Think Tank and Chairman of the Executive Committee of Macao\'s "Ji Xing Project", '
+                  "continually building bridges of communication between Macao's youth and the mainland.",
+                  'Elected CPPCC member: an honour, and above all a responsibility',
+                  'Nansha lies at the geographic centre of the Greater Bay Area and is a major national strategic '
+                  'platform under the Master Plan for Deepening Comprehensive Guangdong–Hong Kong–Macao Cooperation '
+                  'Facing the World in Nansha, Guangzhou (the "Nansha Plan"), as well as a frontier of Guangzhou–Macao '
+                  'cooperation. A Macao member serving here can give full play to the "dual positive role", closely '
+                  'matching what Macao offers with what Nansha needs.',
+                  'Over the next five years, Dr. Yang said, he will conduct in-depth research and offer proposals on '
+                  'financial technology, educational development and Guangzhou–Macao youth exchange. He will '
+                  'contribute "Macao wisdom" to Nansha\'s cross-border finance and fiscal and tax institutional '
+                  "innovation; rely on the association's platform to bring more Macao youth into Nansha to understand "
+                  'the Greater Bay Area and integrate into national development; and focus on educational cooperation, '
+                  'promoting the docking of university and think-tank resources in Guangzhou and Macao and deepening '
+                  'industry–academia–research integration.',
+                  'A membership card, five years of commitment to the people',
+                  'From the banks of the Hou Kong to the shores of the Jiaomen River, what changes is the stage of '
+                  'service; what endures is the dedication of loving the country, loving Macao and serving the Greater '
+                  'Bay Area. We look forward to Member Yang Cheng fulfilling his duties in his new post, living up to '
+                  "the trust placed in him, and writing a remarkable chapter for Nansha's development and opening-up "
+                  'and for deeper Guangzhou–Macao cooperation.'],
+           'pt': ['Realizou-se recentemente a primeira sessão do quinto Comité Distrital de Nansha (Cantão) da '
+                  'Conferência Consultiva Política do Povo Chinês (CCPPC). Na sessão, o Dr. Yang Cheng, presidente da '
+                  'Associação de Desenvolvimento de Finanças, Tecnologia e Educação de Macau, foi nomeado membro do '
+                  'novo mandato da CCPPC distrital de Nansha, iniciando formalmente cinco anos de funções — mais um '
+                  'capítulo feliz na cooperação Cantão–Macau e na mobilidade de talentos, e um pleno reconhecimento '
+                  'dos anos que o Dr. Yang dedicou à promoção dos intercâmbios financeiros, tecnológicos e educativos '
+                  'entre Macau e o interior da China.',
+                  'Raízes profundas na tecnologia financeira, dedicação à educação na Grande Baía',
+                  'O Dr. Yang Cheng é licenciado pela Universidade de Ciência e Tecnologia de Macau, com doutoramento '
+                  'em Gestão de Empresas, e é gestor de património profissional (CFMP). Trabalhou numa reputada '
+                  'instituição financeira do exterior como banqueiro privado, participando em planos de incentivos em '
+                  'ações e projetos ESOP de várias empresas cotadas. Desde 2017 dedica-se ao empreendedorismo no '
+                  'comércio eletrónico transfronteiriço, recursos humanos e consultoria, acumulando vasta experiência '
+                  'prática.',
+                  'Enquanto empresário-académico, a sua investigação centra-se na internacionalização do renminbi, na '
+                  'operação digital e na educação fiscal transfronteiriça. Lecionou na Universidade Politécnica de '
+                  'Macau e na Universidade de Cantão e é orientador externo da Bay Area International Business School '
+                  'da Universidade Normal de Pequim. Organizou ainda a compilação da primeira obra de divulgação do '
+                  'direito fiscal de Macau e de livros como «O governo de Macau por patriotas é o requisito mínimo de '
+                  "'Um País, Dois Sistemas'», traduzindo em palavras o seu compromisso de amor à pátria e a Macau.",
+                  'A associação como ponte entre Cantão e Macau',
+                  'A MFTEDA, liderada pelo Dr. Yang, é uma associação profissional no domínio da tecnologia financeira '
+                  'de Macau. Em consonância com a estratégia nacional, integra-se ativamente na Grande Baía '
+                  'Guangdong–Hong Kong–Macau e, com sede em Macau, promove o desenvolvimento da tecnologia financeira '
+                  'e da educação à maneira de um think tank de alto nível.',
+                  'Ao longo dos anos, a associação tem estado na linha da frente dos intercâmbios entre o interior da '
+                  'China e Macau: organizou delegações de estudo a Pequim, com visitas a Haidian e à Academia Chinesa '
+                  'de Ciências Sociais, e assinou acordos de cooperação estratégica com universidades como a '
+                  'Universidade de Estudos Internacionais de Jilin e o Instituto de Tecnologia Eletrónica de '
+                  'Changchun, colhendo frutos abundantes na investigação académica, na formação de talentos e na '
+                  'cooperação interuniversitária. O próprio Dr. Yang acumula funções como vice-presidente do think '
+                  'tank Doutores de Macau e presidente da comissão executiva do «Projeto Ji Xing» de Macau, '
+                  'construindo constantemente pontes de comunicação entre os jovens de Macau e o continente.',
+                  'Membro eleito da CCPPC: uma honra e, sobretudo, uma responsabilidade',
+                  'Nansha situa-se no centro geográfico da Grande Baía e é uma plataforma estratégica nacional ao '
+                  'abrigo do Plano Geral de Aprofundamento da Cooperação Global Guangdong–Hong Kong–Macau de Nansha, '
+                  'Cantão, Virada para o Mundo (o «Plano de Nansha»), sendo também a frente avançada da cooperação '
+                  'Cantão–Macau. Um membro de Macau que aqui exerce funções pode desempenhar plenamente o «duplo papel '
+                  'positivo», articulando o que Macau tem de melhor com aquilo de que Nansha precisa.',
+                  'Nos próximos cinco anos, afirmou o Dr. Yang, realizará investigação aprofundada e apresentará '
+                  'propostas nas áreas da tecnologia financeira, do desenvolvimento educativo e do intercâmbio de '
+                  'jovens Cantão–Macau. Contribuirá com a «sabedoria de Macau» para a inovação institucional das '
+                  'finanças transfronteiriças e do sistema fiscal de Nansha; apoiar-se-á na plataforma da associação '
+                  'para levar mais jovens de Macau a Nansha, a compreender a Grande Baía e a integrar-se no '
+                  'desenvolvimento nacional; e centrar-se-á na cooperação educativa, promovendo a articulação entre '
+                  'universidades e think tanks de Cantão e Macau e a integração indústria–academia–investigação.',
+                  'Um cartão de membro, cinco anos de dedicação às pessoas',
+                  'Das margens do rio das Pérolas de Macau às margens do rio Jiaomen, muda o palco de serviço, '
+                  'permanece o coração leal que ama a pátria, ama Macau e serve a Grande Baía. Aguardamos com '
+                  'expectativa que o membro Yang Cheng cumpra as suas funções no novo cargo, digno da confiança '
+                  'depositada, e escreva um capítulo marcante para o desenvolvimento e abertura de Nansha e para a '
+                  'cooperação profunda entre Cantão e Macau.']},
+  'images': [{'file': 'yang-cheng-nansha-cppcc-member-1.webp',
+              'after': 1,
+              'caption': {'zh-TW': '楊誠會長在南沙區政協會議現場',
+                          'zh-CN': '杨诚会长在南沙区政协会议现场',
+                          'en': 'President Yang Cheng at the Nansha District CPPCC session',
+                          'pt': 'O presidente Yang Cheng na sessão da CCPPC do distrito de Nansha'}},
+             {'file': 'yang-cheng-nansha-cppcc-member-2.webp',
+              'after': 9,
+              'caption': {'zh-TW': '澳門委員在會場合影',
+                          'zh-CN': '澳门委员在会场合影',
+                          'en': 'Macao members at the session venue',
+                          'pt': 'Os membros de Macau no local da sessão'}},
+             {'file': 'yang-cheng-nansha-cppcc-member-3.webp',
+              'after': 11,
+              'caption': {'zh-TW': '楊誠會長佩戴委員證出席會議',
+                          'zh-CN': '杨诚会长佩戴委员证出席会议',
+                          'en': 'President Yang Cheng attending with his membership badge',
+                          'pt': 'O presidente Yang Cheng presente com a sua credencial de membro'}}]},
+ {'slug': 'everbright-fintech-forum-2026',
+  'date': '2026-11-05',
+  'category': {'zh-TW': '學會動態', 'zh-CN': '学会动态', 'en': 'Association News', 'pt': 'Notícias da Associação'},
+  'title': {'zh-TW': '攜手光大證券國際合辦金融科技論壇\u3000啟動「澳門金融科技分析競賽」',
+            'zh-CN': '携手光大证券国际合办金融科技论坛\u3000启动「澳门金融科技分析竞赛」',
+            'en': 'MFTEDA and Everbright Securities International Co-host Financial Technology Forum, Launching the '
+                  'Macao Financial Technology Analysis Competition',
+            'pt': 'MFTEDA e Everbright Securities International Coorganizam Fórum de Tecnologia Financeira e Lançam o '
+                  'Concurso de Análise de Tecnologia Financeira de Macau'},
+  'excerpt': {'zh-TW': '學會與光大證券國際聯合主辦「深耕灣區金融科技，賦能澳門多元發展」金融科技論壇，正式啟動「澳門金融科技分析競賽」，設「智能投研助手」及「財經新聞情緒分析」兩大賽道。',
+              'zh-CN': '学会与光大证券国际联合主办「深耕湾区金融科技，赋能澳门多元发展」金融科技论坛，正式启动「澳门金融科技分析竞赛」，设「智能投研助手」及「财经新闻情绪分析」两大赛道。',
+              'en': 'MFTEDA and Everbright Securities International co-hosted the forum "Deepening Greater Bay Area '
+                    'Fintech, Empowering Macao\'s Diversified Development" and officially launched the Macao Financial '
+                    'Technology Analysis Competition, with two tracks: an intelligent investment research assistant '
+                    'and financial news sentiment analysis.',
+              'pt': 'A MFTEDA e a Everbright Securities International coorganizaram o fórum «Aprofundar a Tecnologia '
+                    'Financeira na Grande Baía, Potenciar o Desenvolvimento Diversificado de Macau» e lançaram '
+                    'oficialmente o Concurso de Análise de Tecnologia Financeira de Macau, com duas vertentes: '
+                    'assistente inteligente de investigação de investimentos e análise de sentimento de notícias '
+                    'financeiras.'},
+  'source': {'name': {'zh-TW': 'MFTEDA微信公眾號',
+                      'zh-CN': 'MFTEDA微信公众号',
+                      'en': 'MFTEDA WeChat Official Account',
+                      'pt': 'Conta Oficial do WeChat da MFTEDA'},
+             'url': 'https://mp.weixin.qq.com/s/sy_is77a-NYtlks8W7QJKA'},
+  'body': {'zh-TW': ['由澳門財經科技與教育發展學會和光大證券國際聯合主辦的「深耕灣區金融科技，賦能澳門多元發展」金融科技論壇，於11月4日上午10時假澳門旅遊塔舉行，會上正式啟動「澳門金融科技分析競賽」。',
+                     '論壇聚焦人工智能在金融領域的創新應用，並把人才培育落到具體研究課題，吸引政界、金融業界、高等院校及專業團體代表出席。',
+                     '立法會議員、澳門財經科技與教育發展學會榮譽會長黃家倫代表主辦方出席活動。出席嘉賓包括澳門特區行政會委員葉兆佳，全國人大澳區代表、立法會議員施家倫、何敬麟，全國政協委員、澳門日報總編輯崔志濤，以及光大證券國際副行政總裁兼首席風險官朱毅等，聯同金融業界、高等院校及專業團體代表，共同見證論壇舉行及競賽啟動。',
+                     '光大財富董事兼財富管理部主管劉豐碩致詞表示，澳門正推動「1+4」經濟適度多元發展策略，現代金融與高新技術為重點產業。澳門在財富管理、債券市場及中葡金融服務平台等方面迎來新機遇。金融科技創新有助提升服務效率，更需培育兼具金融知識、科技能力及風險意識的複合型人才，為澳門現代金融產業注入新動力。',
+                     '前沿趨勢分析\u3000探討AI賦能財富管理',
+                     '論壇設有專題分享環節，學會邀請澳門科技大學可持續發展研究所助理教授沈濤博士，以及光大證券國際董事兼產品開發及零售研究部主管陳政生擔任主講嘉賓。',
+                     '沈濤博士從學術研究角度介紹競賽內容及研究方向，協助參賽者深入了解金融科技創新應用的核心要求。陳政生則結合全球經濟分析及財富管理實務經驗，探討人工智能技術如何賦能財富管理業務，以及AI在跨境金融服務場景中的應用前景與挑戰，為金融科技與傳統金融業務的融合發展提供專業視角。',
+                     '聚焦可信人工智能\u3000設兩大賽道',
+                     '論壇重點之一為學會啟動「澳門金融科技分析競賽」，主題為「生成式AI在智能投研與金融資訊服務的應用——構建可信、可溯源的金融AI助手」，秉持「可信、可溯、可落地」理念，鼓勵青年探索智能投資研究及金融資訊服務的創新應用。',
+                     '競賽設「智能投研助手」及「財經新聞情緒分析」兩大賽道。競賽強調事實核查、引用溯源及風險控制，主辦方將統一提供上市公司披露文件、交易所公告及財經新聞數據，並設置財務核對、時效性事實及反向誘導等測試題目，考驗參賽系統的準確性與可靠性。',
+                     '賽事分為報名組隊、線上選拔、總決賽現場答辯及頒獎四個階段。總決賽設實時壓力測試，由評審即場提問，檢驗系統即時應對能力。評分綜合考慮準確性與幻覺控制、引用溯源、工程完成度、金融專業度及創新落地價值，確保專業、公平、透明。',
+                     '深化產學研合作\u3000培育金融科技青年人才',
+                     '財經學會希望透過主辦論壇及競賽，為澳門青年搭建金融科技創新實踐平台，鼓勵參賽者將人工智能技術應用於真實金融問題，提升專業研究、創新思維及實務應用能力。',
+                     '未來，學會將繼續發揮在財經教育與科技推廣方面的平台優勢，深化與金融業界、高等院校、專業團體的合作，積極探索金融科技合規創新應用，推動金融專業人才培育，以教育與科技雙輪驅動，助力澳門現代金融產業發展及經濟適度多元，積極融入國家發展大局。'],
+           'zh-CN': ['由澳门财经科技与教育发展学会和光大证券国际联合主办的「深耕湾区金融科技，赋能澳门多元发展」金融科技论坛，于11月4日上午10时假澳门旅游塔举行，会上正式启动「澳门金融科技分析竞赛」。',
+                     '论坛聚焦人工智能在金融领域的创新应用，并把人才培育落到具体研究课题，吸引政界、金融业界、高等院校及专业团体代表出席。',
+                     '立法会议员、澳门财经科技与教育发展学会荣誉会长黄家伦代表主办方出席活动。出席嘉宾包括澳门特区行政会委员叶兆佳，全国人大澳区代表、立法会议员施家伦、何敬麟，全国政协委员、澳门日报总编辑崔志涛，以及光大证券国际副行政总裁兼首席风险官朱毅等，联同金融业界、高等院校及专业团体代表，共同见证论坛举行及竞赛启动。',
+                     '光大财富董事兼财富管理部主管刘丰硕致词表示，澳门正推动「1+4」经济适度多元发展策略，现代金融与高新技术为重点产业。澳门在财富管理、债券市场及中葡金融服务平台等方面迎来新机遇。金融科技创新有助提升服务效率，更需培育兼具金融知识、科技能力及风险意识的复合型人才，为澳门现代金融产业注入新动力。',
+                     '前沿趋势分析\u3000探讨AI赋能财富管理',
+                     '论坛设有专题分享环节，学会邀请澳门科技大学可持续发展研究所助理教授沈涛博士，以及光大证券国际董事兼产品开发及零售研究部主管陈政生担任主讲嘉宾。',
+                     '沈涛博士从学术研究角度介绍竞赛内容及研究方向，协助参赛者深入了解金融科技创新应用的核心要求。陈政生则结合全球经济分析及财富管理实务经验，探讨人工智能技术如何赋能财富管理业务，以及AI在跨境金融服务场景中的应用前景与挑战，为金融科技与传统金融业务的融合发展提供专业视角。',
+                     '聚焦可信人工智能\u3000设两大赛道',
+                     '论坛重点之一为学会启动「澳门金融科技分析竞赛」，主题为「生成式AI在智能投研与金融资讯服务的应用——构建可信、可溯源的金融AI助手」，秉持「可信、可溯、可落地」理念，鼓励青年探索智能投资研究及金融资讯服务的创新应用。',
+                     '竞赛设「智能投研助手」及「财经新闻情绪分析」两大赛道。竞赛强调事实核查、引用溯源及风险控制，主办方将统一提供上市公司披露文件、交易所公告及财经新闻数据，并设置财务核对、时效性事实及反向诱导等测试题目，考验参赛系统的准确性与可靠性。',
+                     '赛事分为报名组队、线上选拔、总决赛现场答辩及颁奖四个阶段。总决赛设实时压力测试，由评审即场提问，检验系统即时应对能力。评分综合考虑准确性与幻觉控制、引用溯源、工程完成度、金融专业度及创新落地价值，确保专业、公平、透明。',
+                     '深化产学研合作\u3000培育金融科技青年人才',
+                     '财经学会希望透过主办论坛及竞赛，为澳门青年搭建金融科技创新实践平台，鼓励参赛者将人工智能技术应用于真实金融问题，提升专业研究、创新思维及实务应用能力。',
+                     '未来，学会将继续发挥在财经教育与科技推广方面的平台优势，深化与金融业界、高等院校、专业团体的合作，积极探索金融科技合规创新应用，推动金融专业人才培育，以教育与科技双轮驱动，助力澳门现代金融产业发展及经济适度多元，积极融入国家发展大局。'],
+           'en': ['The financial technology forum "Deepening Greater Bay Area Fintech, Empowering Macao\'s Diversified '
+                  'Development", co-hosted by the Macao Financial Technology and Education Development Association and '
+                  'Everbright Securities International, was held at the Macau Tower at 10 a.m. on 4 November, where '
+                  'the Macao Financial Technology Analysis Competition was officially launched.',
+                  'The forum focused on innovative applications of artificial intelligence in finance and anchored '
+                  'talent development in concrete research topics, attracting representatives from government, the '
+                  'financial industry, higher education institutions and professional bodies.',
+                  'Vong Ka Lon, member of the Legislative Assembly and Honorary President of the association, attended '
+                  'on behalf of the organisers. Guests included Ip Sio Kai, member of the Executive Council of the '
+                  "Macao SAR; Si Ka Lon and Ho King Lun, Macao deputies to the National People's Congress and members "
+                  'of the Legislative Assembly; Choi Chi Tou, member of the CPPCC National Committee and '
+                  'Editor-in-Chief of Macao Daily News; and Zhu Yi, Deputy Chief Executive Officer and Chief Risk '
+                  'Officer of Everbright Securities International, who joined representatives of the financial '
+                  'industry, universities and professional bodies to witness the forum and the competition launch.',
+                  'Liu Fengshuo, Director of Everbright Wealth Management and Head of the Wealth Management '
+                  'Department, said in his address that Macao is advancing the "1+4" strategy of appropriately '
+                  'diversified economic development, in which modern finance and high technology are priority '
+                  'industries, bringing new opportunities in wealth management, bond markets and '
+                  'China–Portuguese-speaking countries financial services. Fintech innovation helps raise service '
+                  'efficiency, and compound talent combining financial knowledge, technological capability and risk '
+                  "awareness must be cultivated to inject fresh impetus into Macao's modern financial industry.",
+                  'Frontier trends: how AI empowers wealth management',
+                  'The forum featured keynote sharing sessions, for which the association invited Dr. Shen Tao, '
+                  'Assistant Professor at the Institute for Sustainable Development of the Macao University of Science '
+                  'and Technology, and Chan Ching Sang, Director of Everbright Securities International and Head of '
+                  'Product Development and Retail Research, as speakers.',
+                  "Dr. Shen Tao introduced the competition's content and research directions from an academic "
+                  'perspective, helping participants understand the core requirements of innovative fintech '
+                  'applications. Mr. Chan drew on global economic analysis and wealth management practice to discuss '
+                  'how AI empowers wealth management and the prospects and challenges of AI in cross-border financial '
+                  'service scenarios, offering a professional view on the integration of fintech and traditional '
+                  'finance.',
+                  'Trustworthy AI in focus: two competition tracks',
+                  "A highlight of the forum was the association's launch of the Macao Financial Technology Analysis "
+                  'Competition, themed "Applications of Generative AI in Intelligent Investment Research and Financial '
+                  'Information Services—Building a Trustworthy, Traceable Financial AI Assistant". Upholding the '
+                  'principles of trustworthiness, traceability and practical deployment, the competition encourages '
+                  'young people to explore innovative applications of intelligent investment research and financial '
+                  'information services.',
+                  'The competition comprises two tracks: an intelligent investment research assistant and financial '
+                  'news sentiment analysis. It emphasises fact-checking, source traceability and risk control. The '
+                  'organisers will uniformly provide listed-company disclosure documents, exchange announcements and '
+                  'financial news data, and set test items on financial verification, time-sensitive facts and '
+                  'adversarial prompting to examine the accuracy and reliability of the competing systems.',
+                  'The contest proceeds in four stages: registration and team formation, online selection, an on-site '
+                  'final defence, and the awards ceremony. The final features real-time stress tests with judges '
+                  "asking questions on the spot to examine the systems' ability to respond instantly. Scoring takes "
+                  'into account accuracy and hallucination control, citation traceability, engineering completeness, '
+                  'financial professionalism and innovative practical value, ensuring professionalism, fairness and '
+                  'transparency.',
+                  'Deepening industry–academia–research cooperation to nurture young fintech talent',
+                  'By hosting the forum and the competition, the association hopes to build a practical platform of '
+                  "fintech innovation for Macao's youth, encouraging participants to apply AI to real financial "
+                  'problems and to strengthen their professional research, innovative thinking and practical '
+                  'application skills.',
+                  'Going forward, the association will continue to leverage its platform strengths in financial '
+                  'education and technology promotion, deepen cooperation with the financial industry, universities '
+                  'and professional bodies, actively explore compliant and innovative fintech applications, and '
+                  'promote the cultivation of financial professionals—driven by the twin wheels of education and '
+                  "technology—to support Macao's modern financial industry, its appropriately diversified economy and "
+                  'its active integration into national development.'],
+           'pt': ['O fórum de tecnologia financeira «Aprofundar a Tecnologia Financeira na Grande Baía, Potenciar o '
+                  'Desenvolvimento Diversificado de Macau», coorganizado pela Associação de Desenvolvimento de '
+                  'Finanças, Tecnologia e Educação de Macau e pela Everbright Securities International, realizou-se '
+                  'pelas 10h00 do dia 4 de novembro na Torre de Macau, tendo sido oficialmente lançado o Concurso de '
+                  'Análise de Tecnologia Financeira de Macau.',
+                  'O fórum centrou-se nas aplicações inovadoras da inteligência artificial no domínio financeiro e '
+                  'ancorou a formação de talentos em temas concretos de investigação, atraindo representantes do '
+                  'governo, do setor financeiro, do ensino superior e de associações profissionais.',
+                  'Vong Ka Lon, deputado à Assembleia Legislativa e presidente honorário da associação, esteve '
+                  'presente em representação dos organizadores. Entre os convidados contaram-se Ip Sio Kai, membro do '
+                  'Conselho Executivo da RAEM; Si Ka Lon e Ho King Lun, deputados de Macau à Assembleia Popular '
+                  'Nacional e à Assembleia Legislativa; Choi Chi Tou, membro do Comité Nacional da CCPPC e '
+                  'redator-chefe do Diário de Macau; e Zhu Yi, vice-presidente executivo e diretor de risco da '
+                  'Everbright Securities International, que, juntamente com representantes do setor financeiro, das '
+                  'universidades e das associações profissionais, testemunharam a realização do fórum e o lançamento '
+                  'do concurso.',
+                  'Liu Fengshuo, administrador da Everbright Wealth Management e responsável pelo departamento de '
+                  'gestão de património, afirmou no seu discurso que Macau está a promover a estratégia de '
+                  'diversificação económica «1+4», na qual as finanças modernas e a alta tecnologia são indústrias '
+                  'prioritárias, surgindo novas oportunidades na gestão de património, no mercado obrigacionista e na '
+                  'plataforma de serviços financeiros sino-lusófonos. A inovação fintech ajuda a elevar a eficiência '
+                  'dos serviços, sendo necessário formar talentos versáteis que combinem conhecimento financeiro, '
+                  'capacidade tecnológica e consciência do risco, para injetar novo dinamismo na indústria financeira '
+                  'moderna de Macau.',
+                  'Tendências de vanguarda: como a IA potencia a gestão de património',
+                  'O fórum incluiu sessões temáticas, para as quais a associação convidou como oradores o Dr. Shen '
+                  'Tao, professor auxiliar do Instituto para o Desenvolvimento Sustentável da Universidade de Ciência '
+                  'e Tecnologia de Macau, e Chan Ching Sang, administrador da Everbright Securities International e '
+                  'responsável pelo departamento de desenvolvimento de produtos e de investigação de retalho.',
+                  'O Dr. Shen Tao apresentou, numa perspetiva académica, os conteúdos e as linhas de investigação do '
+                  'concurso, ajudando os participantes a compreender os requisitos essenciais das aplicações '
+                  'inovadoras de fintech. Chan Ching Sang, por seu lado, recorreu à análise económica global e à '
+                  'experiência prática em gestão de património para abordar o modo como a IA potencia o negócio de '
+                  'gestão de património e as perspetivas e desafios da IA em cenários de serviços financeiros '
+                  'transfronteiriços, oferecendo uma visão profissional sobre a integração entre fintech e finanças '
+                  'tradicionais.',
+                  'IA fiável em destaque: duas vertentes de competição',
+                  'Um dos pontos altos do fórum foi o lançamento pela associação do Concurso de Análise de Tecnologia '
+                  'Financeira de Macau, subordinado ao tema «Aplicações da IA Generativa na Investigação Inteligente '
+                  'de Investimentos e nos Serviços de Informação Financeira — Construir um Assistente Financeiro de IA '
+                  'Fiável e Rastreável». Fiel aos princípios de fiabilidade, rastreabilidade e aplicabilidade, o '
+                  'concurso incentiva os jovens a explorar aplicações inovadoras da investigação inteligente de '
+                  'investimentos e dos serviços de informação financeira.',
+                  'O concurso compreende duas vertentes: assistente inteligente de investigação de investimentos e '
+                  'análise de sentimento de notícias financeiras. Dá ênfase à verificação de factos, à rastreabilidade '
+                  'das citações e ao controlo de riscos. Os organizadores fornecerão de forma uniforme documentos de '
+                  'divulgação de empresas cotadas, anúncios bolsistas e dados de notícias financeiras, e definirão '
+                  'provas de verificação financeira, factos sensíveis ao tempo e indução adversarial, de modo a testar '
+                  'a precisão e a fiabilidade dos sistemas concorrentes.',
+                  'A prova desenrola-se em quatro fases: inscrição e formação de equipas, seleção em linha, defesa '
+                  'presencial na grande final e cerimónia de entrega de prémios. A final inclui testes de resistência '
+                  'em tempo real, com perguntas imediatas do júri, para aferir a capacidade de resposta instantânea '
+                  'dos sistemas. A pontuação pondera a precisão e o controlo de alucinações, a rastreabilidade das '
+                  'citações, o grau de realização técnica, o rigor financeiro e o valor inovador de aplicação, '
+                  'garantindo profissionalismo, equidade e transparência.',
+                  'Aprofundar a cooperação indústria–academia–investigação para formar jovens talentos fintech',
+                  'Ao organizar o fórum e o concurso, a associação pretende construir para a juventude de Macau uma '
+                  'plataforma prática de inovação fintech, incentivando os participantes a aplicar a IA a problemas '
+                  'financeiros reais e a elevar as suas capacidades de investigação profissional, pensamento inovador '
+                  'e aplicação prática.',
+                  'No futuro, a associação continuará a valorizar as suas vantagens de plataforma na educação '
+                  'financeira e na divulgação tecnológica, aprofundando a cooperação com o setor financeiro, as '
+                  'universidades e as associações profissionais, explorando ativamente aplicações fintech inovadoras e '
+                  'conformes, e promovendo a formação de profissionais financeiros — impulsionada pelas duas rodas da '
+                  'educação e da tecnologia — para apoiar a indústria financeira moderna de Macau, a diversificação '
+                  'adequada da sua economia e a integração ativa no desenvolvimento nacional.']},
+  'images': [{'file': 'everbright-fintech-forum-2026-1.webp',
+              'after': 1,
+              'caption': {'zh-TW': '金融科技論壇暨「澳門金融科技分析競賽」啟動儀式',
+                          'zh-CN': '金融科技论坛暨「澳门金融科技分析竞赛」启动仪式',
+                          'en': 'Launch ceremony of the forum and the Macao Financial Technology Analysis Competition',
+                          'pt': 'Cerimónia de lançamento do fórum e do Concurso de Análise de Tecnologia Financeira de '
+                                'Macau'}},
+             {'file': 'everbright-fintech-forum-2026-2.webp',
+              'after': 3,
+              'caption': {'zh-TW': '出席嘉賓合影',
+                          'zh-CN': '出席嘉宾合影',
+                          'en': 'Group photo of attending guests',
+                          'pt': 'Fotografia de grupo dos convidados'}},
+             {'file': 'everbright-fintech-forum-2026-3.webp',
+              'after': 4,
+              'caption': {'zh-TW': '光大財富董事兼財富管理部主管劉豐碩致辭',
+                          'zh-CN': '光大财富董事兼财富管理部主管刘丰硕致辞',
+                          'en': 'Liu Fengshuo, Director of Everbright Wealth Management, delivers his address',
+                          'pt': 'Discurso de Liu Fengshuo, administrador da Everbright Wealth Management'}},
+             {'file': 'everbright-fintech-forum-2026-4.webp',
+              'after': 7,
+              'caption': {'zh-TW': '光大證券國際董事陳政生主講',
+                          'zh-CN': '光大证券国际董事陈政生主讲',
+                          'en': 'Chan Ching Sang of Everbright Securities International delivers his keynote',
+                          'pt': 'Palestra de Chan Ching Sang, administrador da Everbright Securities International'}}]},
+ {'slug': 'sensetime-raccoon-opc-macao-launch',
+  'date': '2026-11-30',
+  'category': {'zh-TW': '學會動態', 'zh-CN': '学会动态', 'en': 'Association News', 'pt': 'Notícias da Associação'},
+  'title': {'zh-TW': '商湯小浣熊OPC人才孵化中心澳門站正式成立',
+            'zh-CN': '商汤小浣熊OPC人才孵化中心澳门站正式成立',
+            'en': 'SenseTime Raccoon OPC Talent Incubation Center Macao Station Officially Established',
+            'pt': 'Centro de Incubação de Talentos OPC SenseTime Raccoon — Estação de Macau Oficialmente Inaugurado'},
+  'excerpt': {'zh-TW': '學會與商湯科技共同發起的商湯小浣熊OPC人才孵化中心澳門站舉行成立揭牌儀式，將構建覆蓋課程培訓、實踐項目、創業孵化的全鏈條培養體系，助力澳門青年把握AI時代機遇。',
+              'zh-CN': '学会与商汤科技共同发起的商汤小浣熊OPC人才孵化中心澳门站举行成立揭牌仪式，将构建覆盖课程培训、实践项目、创业孵化的全链条培养体系，助力澳门青年把握AI时代机遇。',
+              'en': 'The Macao Station of the SenseTime Raccoon OPC Talent Incubation Center, co-founded by MFTEDA and '
+                    'SenseTime, was officially inaugurated. It will build a full-chain training system covering '
+                    "courses, practical projects and startup incubation, helping Macao's youth seize the opportunities "
+                    'of the AI era.',
+              'pt': 'A Estação de Macau do Centro de Incubação de Talentos OPC SenseTime Raccoon, cofundado pela '
+                    'MFTEDA e pela SenseTime, foi oficialmente inaugurada. O centro construirá um sistema de formação '
+                    'de cadeia completa que abrange cursos, projetos práticos e incubação de empresas, ajudando os '
+                    'jovens de Macau a aproveitar as oportunidades da era da IA.'},
+  'source': {'name': {'zh-TW': 'MFTEDA微信公眾號',
+                      'zh-CN': 'MFTEDA微信公众号',
+                      'en': 'MFTEDA WeChat Official Account',
+                      'pt': 'Conta Oficial do WeChat da MFTEDA'},
+             'url': 'https://mp.weixin.qq.com/s/1AS074EVTRMRwZ6ImU4kHQ'},
+  'body': {'zh-TW': ['為進一步推動人工智能技術與澳門財經和教育產業深度融合，落實澳門經濟適度多元發展戰略，培育AI時代創新型人才，由澳門財經科技與教育發展學會與商湯科技共同發起的商湯小浣熊OPC人才孵化中心澳門站，於11月29日下午3時舉行成立揭牌儀式。',
+                     '澳門特區立法會官委議員黃家倫，澳門特區政府經濟及科技發展局科技產業促進處代處長胡振倫，澳門財經科技與教育發展學會會長楊誠，商湯科技大模型產品副總裁賈安亞，商湯科技產品運營總監王尚，澳門博士智庫主席鄧偉強，澳門城市大學商學院副院長田一輝，澳門理工大學博彩旅遊教學及研究中心副主任蕭宇寧，澳門海易通達科技有限公司總經理韓婧怡，商湯小浣熊產品線技術負責人馬林等嘉賓共同主持了揭牌儀式。',
+                     '黃家倫在致辭時表示，科技創新是澳門經濟適度多元發展的重要引擎，而人才是創新發展的根本。OPC人才孵化中心落地澳門，恰逢其時，期待中心發揮平台優勢，幫助澳門青年掌握AI工具、拓寬職業路徑，為澳門產業升級儲備新質人才力量。',
+                     '楊誠指出，人工智能正在深刻改變財經行業的業態與人才需求。學會此次與商湯科技共同發起成立孵化中心，正是希望搭建連接前沿技術與本地人才的橋樑，探索「AI+財經」人才培養新模式，讓更多澳門青年在AI浪潮中找到屬於自己的發展機遇。',
+                     '賈安亞介紹了商湯科技在大模型領域的技術積累。她表示，商湯小浣熊致力於讓AI能力人人可用、易學易用。澳門站的成立是商湯小浣熊人才孵化生態佈局的重要節點，商湯將以領先的大模型產品為基座，為學員提供從工具學習到創業實踐的全鏈路支持。',
+                     '為進一步落地OPC人才合作細節，商湯科技分別與澳門財經科技與教育發展學會、澳門海易通達科技有限公司簽署合作協議，圍繞AI人才培養、落地運營等方面展開深度合作，為中心在澳門的持續發展奠定堅實基礎。',
+                     '商湯小浣熊產品運營負責人王尚總監詳細介紹了中心的運營規劃。中心將以商湯小浣熊大模型產品為核心載體，構建覆蓋課程培訓、實踐項目、創業孵化的全鏈條培養體系，對接真實產業需求，實現從學習到創收的完整閉環。',
+                     '在生態共建夥伴分享環節，韓婧怡總經理介紹了海易通達的本地資源與服務能力，表示將積極推動中心課程與澳門市場需求精準對接，助力人才生態在本地紮根。杜岩松先生則結合自身在AI學習社區與產業發展領域的豐富經驗，分享了AI人才社群化培養的實踐路徑，為中心運營提供了有益借鑒。',
+                     '隨著人工智能技術的加速普及，「OPC」（一人公司）正從概念走向現實，商湯小浣熊OPC人才孵化中心澳門站的成立，為澳門青年開闢了接觸前沿AI技術、實現職業躍遷的新通道，也為澳門經濟適度多元發展注入了人才活水。未來，中心將持續聯動政企學研各界夥伴，完善人才培養與產業對接機制，為粵港澳大灣區人工智能生態建設貢獻力量。'],
+           'zh-CN': ['为进一步推动人工智能技术与澳门财经和教育产业深度融合，落实澳门经济适度多元发展战略，培育AI时代创新型人才，由澳门财经科技与教育发展学会与商汤科技共同发起的商汤小浣熊OPC人才孵化中心澳门站，于11月29日下午3时举行成立揭牌仪式。',
+                     '澳门特区立法会官委议员黄家伦，澳门特区政府经济及科技发展局科技产业促进处代处长胡振伦，澳门财经科技与教育发展学会会长杨诚，商汤科技大模型产品副总裁贾安亚，商汤科技产品运营总监王尚，澳门博士智库主席邓伟强，澳门城市大学商学院副院长田一辉，澳门理工大学博彩旅游教学及研究中心副主任萧宇宁，澳门海易通达科技有限公司总经理韩婧怡，商汤小浣熊产品线技术负责人马林等嘉宾共同主持了揭牌仪式。',
+                     '黄家伦在致辞时表示，科技创新是澳门经济适度多元发展的重要引擎，而人才是创新发展的根本。OPC人才孵化中心落地澳门，恰逢其时，期待中心发挥平台优势，帮助澳门青年掌握AI工具、拓宽职业路径，为澳门产业升级储备新质人才力量。',
+                     '杨诚指出，人工智能正在深刻改变财经行业的业态与人才需求。学会此次与商汤科技共同发起成立孵化中心，正是希望搭建连接前沿技术与本地人才的桥梁，探索「AI+财经」人才培养新模式，让更多澳门青年在AI浪潮中找到属于自己的发展机遇。',
+                     '贾安亚介绍了商汤科技在大模型领域的技术积累。她表示，商汤小浣熊致力于让AI能力人人可用、易学易用。澳门站的成立是商汤小浣熊人才孵化生态布局的重要节点，商汤将以领先的大模型产品为基座，为学员提供从工具学习到创业实践的全链路支持。',
+                     '为进一步落地OPC人才合作细节，商汤科技分别与澳门财经科技与教育发展学会、澳门海易通达科技有限公司签署合作协议，围绕AI人才培养、落地运营等方面展开深度合作，为中心在澳门的持续发展奠定坚实基础。',
+                     '商汤小浣熊产品运营负责人王尚总监详细介绍了中心的运营规划。中心将以商汤小浣熊大模型产品为核心载体，构建覆盖课程培训、实践项目、创业孵化的全链条培养体系，对接真实产业需求，实现从学习到创收的完整闭环。',
+                     '在生态共建伙伴分享环节，韩婧怡总经理介绍了海易通达的本地资源与服务能力，表示将积极推动中心课程与澳门市场需求精准对接，助力人才生态在本地扎根。杜岩松先生则结合自身在AI学习社区与产业发展领域的丰富经验，分享了AI人才社群化培养的实践路径，为中心运营提供了有益借鉴。',
+                     '随著人工智能技术的加速普及，「OPC」（一人公司）正从概念走向现实，商汤小浣熊OPC人才孵化中心澳门站的成立，为澳门青年开辟了接触前沿AI技术、实现职业跃迁的新通道，也为澳门经济适度多元发展注入了人才活水。未来，中心将持续联动政企学研各界伙伴，完善人才培养与产业对接机制，为粤港澳大湾区人工智能生态建设贡献力量。'],
+           'en': ["To further integrate artificial intelligence with Macao's financial and education industries, "
+                  'implement the strategy of appropriately diversified economic development and cultivate innovative '
+                  'talent for the AI era, the Macao Station of the SenseTime Raccoon OPC Talent Incubation '
+                  'Center—co-founded by the Macao Financial Technology and Education Development Association and '
+                  'SenseTime—held its inauguration ceremony at 3 p.m. on 29 November.',
+                  'Guests officiating at the unveiling included Vong Ka Lon, government-appointed member of the Macao '
+                  'SAR Legislative Assembly; Wu Chon Lon, acting head of the Technology Industry Promotion Division of '
+                  'the Economic and Technological Development Bureau; Yang Cheng, President of the association; Jia '
+                  'Anya, Vice President of Large Model Products at SenseTime; Wang Shang, Director of Product '
+                  'Operations at SenseTime; Tang Wai Keong, Chairman of the Macao Doctors Think Tank; Tian Yihui, '
+                  'Associate Dean of the Faculty of Business at the City University of Macao; Xiao Yuning, Deputy '
+                  'Director of the Gaming and Tourism Teaching and Research Centre at Macao Polytechnic University; '
+                  'Han Jingyi, General Manager of Macao NexMatrix Technology Co., Ltd.; and Ma Lin, technical lead of '
+                  'the SenseTime Raccoon product line.',
+                  "In his address, Vong Ka Lon said that technological innovation is an important engine of Macao's "
+                  'appropriately diversified economic development, and that talent is the foundation of innovation. '
+                  'The arrival of the OPC Talent Incubation Center in Macao is timely, and he expressed the hope that '
+                  "the center will leverage its platform strengths to help Macao's youth master AI tools and broaden "
+                  "their career paths, building a reserve of new-quality talent for Macao's industrial upgrading.",
+                  'Yang Cheng noted that AI is profoundly changing the business landscape and talent demands of the '
+                  'financial industry. By co-founding the incubation center with SenseTime, the association hopes to '
+                  'build a bridge between frontier technology and local talent, to explore a new model of "AI + '
+                  'finance" talent cultivation, and to enable more Macao youth to find their own development '
+                  'opportunities amid the AI wave.',
+                  "Jia Anya introduced SenseTime's technical accumulation in large models. SenseTime Raccoon, she "
+                  'said, is committed to making AI capabilities usable, learnable and accessible to everyone. The '
+                  "establishment of the Macao station is an important node in SenseTime Raccoon's talent incubation "
+                  'ecosystem, and SenseTime will provide full-chain support from tool learning to entrepreneurial '
+                  'practice on the foundation of its leading large-model products.',
+                  'To implement the details of OPC talent cooperation, SenseTime signed cooperation agreements '
+                  'respectively with the association and with Macao NexMatrix Technology Co., Ltd., engaging in '
+                  'in-depth cooperation on AI talent cultivation and on-the-ground operations, laying a solid '
+                  "foundation for the center's sustained development in Macao.",
+                  "Wang Shang, Director of Product Operations for SenseTime Raccoon, presented the center's operating "
+                  "plan in detail. With SenseTime Raccoon's large-model products as the core carrier, the center will "
+                  'build a full-chain training system covering courses, practical projects and startup incubation, '
+                  'connecting to real industrial demand and completing the full loop from learning to earning.',
+                  "In the ecosystem partners' sharing session, General Manager Han Jingyi introduced NexMatrix's local "
+                  "resources and service capabilities, pledging to align the center's courses precisely with Macao's "
+                  'market needs and to help the talent ecosystem take root locally. Mr. Du Yansong, drawing on his '
+                  'extensive experience in AI learning communities and industrial development, shared practical '
+                  "pathways for community-based AI talent cultivation, offering useful reference for the center's "
+                  'operations.',
+                  'As AI adoption accelerates, the "OPC" (one-person company) is moving from concept to reality. The '
+                  'establishment of the SenseTime Raccoon OPC Talent Incubation Center Macao Station opens a new '
+                  "channel for Macao's youth to access frontier AI technology and achieve career advancement, and "
+                  "injects fresh talent into Macao's appropriately diversified economic development. Going forward, "
+                  'the center will continue to connect partners across government, industry, academia and research, '
+                  'refine the mechanisms linking talent cultivation with industrial demand, and contribute to building '
+                  "the Greater Bay Area's AI ecosystem."],
+           'pt': ['Para promover a integração profunda da inteligência artificial com as indústrias financeira e '
+                  'educativa de Macau, implementar a estratégia de diversificação adequada da economia e formar '
+                  'talentos inovadores para a era da IA, a Estação de Macau do Centro de Incubação de Talentos OPC '
+                  'SenseTime Raccoon, cofundado pela MFTEDA e pela SenseTime, realizou a sua cerimónia de inauguração '
+                  'pelas 15h00 do dia 29 de novembro.',
+                  'Presidiram ao descerramento Vong Ka Lon, deputado nomeado à Assembleia Legislativa da RAEM; Wu Chon '
+                  'Lon, chefe substituto da Divisão de Promoção da Indústria Tecnológica da Direção dos Serviços de '
+                  'Economia e Desenvolvimento Tecnológico; Yang Cheng, presidente da associação; Jia Anya, '
+                  'vice-presidente de produtos de grandes modelos da SenseTime; Wang Shang, diretor de operações de '
+                  'produto da SenseTime; Tang Wai Keong, presidente do think tank Doutores de Macau; Tian Yihui, '
+                  'vice-decano da Faculdade de Gestão da Universidade da Cidade de Macau; Xiao Yuning, subdirector do '
+                  'Centro de Ensino e Investigação em Jogos e Turismo da Universidade Politécnica de Macau; Han '
+                  'Jingyi, diretora-geral da Macao NexMatrix Technology Co., Ltd.; e Ma Lin, responsável técnico da '
+                  'linha de produtos SenseTime Raccoon.',
+                  'No seu discurso, Vong Ka Lon afirmou que a inovação tecnológica é um motor importante da '
+                  'diversificação adequada da economia de Macau, e que o talento é a raiz do desenvolvimento inovador. '
+                  'A chegada do Centro de Incubação de Talentos OPC a Macau é oportuna, e expressou a expectativa de '
+                  'que o centro valorize as suas vantagens de plataforma para ajudar os jovens de Macau a dominar as '
+                  'ferramentas de IA e a alargar os seus percursos profissionais, formando uma reserva de talentos de '
+                  'nova qualidade para a atualização industrial de Macau.',
+                  'Yang Cheng assinalou que a IA está a transformar profundamente a configuração do setor financeiro e '
+                  'as suas necessidades de talento. Ao cofundar o centro de incubação com a SenseTime, a associação '
+                  'pretende construir uma ponte entre a tecnologia de fronteira e o talento local, explorar um novo '
+                  'modelo de formação de talentos «IA + finanças» e permitir que mais jovens de Macau encontrem as '
+                  'suas oportunidades de desenvolvimento na vaga da IA.',
+                  'Jia Anya apresentou a acumulação tecnológica da SenseTime no domínio dos grandes modelos. O '
+                  'SenseTime Raccoon, afirmou, dedica-se a tornar as capacidades de IA utilizáveis e acessíveis a '
+                  'todos. A criação da Estação de Macau é um nó importante no ecossistema de incubação de talentos do '
+                  'SenseTime Raccoon, e a SenseTime oferecerá aos formandos um apoio de cadeia completa, da '
+                  'aprendizagem de ferramentas à prática empreendedora, assente nos seus produtos líderes de grandes '
+                  'modelos.',
+                  'Para concretizar os detalhes da cooperação em talentos OPC, a SenseTime assinou acordos de '
+                  'cooperação respetivamente com a associação e com a Macao NexMatrix Technology Co., Ltd., '
+                  'desenvolvendo cooperação profunda na formação de talentos em IA e na operação local, e lançando uma '
+                  'base sólida para o desenvolvimento sustentado do centro em Macau.',
+                  'Wang Shang, diretor de operações de produto do SenseTime Raccoon, apresentou em detalhe o plano de '
+                  'operação do centro. Tendo como núcleo os produtos de grandes modelos do SenseTime Raccoon, o centro '
+                  'construirá um sistema de formação de cadeia completa que abrange cursos, projetos práticos e '
+                  'incubação de empresas, articulado com as necessidades reais da indústria e fechando o ciclo '
+                  'completo da aprendizagem à geração de receitas.',
+                  'Na sessão de partilha dos parceiros do ecossistema, a diretora-geral Han Jingyi apresentou os '
+                  'recursos locais e a capacidade de serviço da NexMatrix, comprometendo-se a articular com precisão '
+                  'os cursos do centro com as necessidades do mercado de Macau, ajudando o ecossistema de talento a '
+                  'enraizar-se localmente. O Sr. Du Yansong, com base na sua vasta experiência em comunidades de '
+                  'aprendizagem de IA e no desenvolvimento industrial, partilhou percursos práticos de formação '
+                  'comunitária de talentos em IA, uma referência útil para a operação do centro.',
+                  'Com a aceleração da adoção da IA, o conceito de «OPC» (empresa unipessoal) está a tornar-se '
+                  'realidade. A criação da Estação de Macau do Centro de Incubação de Talentos OPC SenseTime Raccoon '
+                  'abre um novo canal para os jovens de Macau acederem à tecnologia de IA de fronteira e progredirem '
+                  'profissionalmente, injetando talento novo na diversificação adequada da economia de Macau. No '
+                  'futuro, o centro continuará a articular parceiros do governo, da indústria, da academia e da '
+                  'investigação, aperfeiçoando os mecanismos de ligação entre formação de talento e procura '
+                  'industrial, e contribuindo para a construção do ecossistema de IA da Grande Baía Guangdong–Hong '
+                  'Kong–Macau.']},
+  'images': [{'file': 'sensetime-raccoon-opc-macao-launch-1.webp',
+              'after': 1,
+              'caption': {'zh-TW': '商湯小浣熊OPC人才孵化中心澳門站揭牌儀式',
+                          'zh-CN': '商汤小浣熊OPC人才孵化中心澳门站揭牌仪式',
+                          'en': 'Unveiling ceremony of the SenseTime Raccoon OPC Talent Incubation Center Macao '
+                                'Station',
+                          'pt': 'Cerimónia de descerramento da Estação de Macau do Centro de Incubação de Talentos OPC '
+                                'SenseTime Raccoon'}},
+             {'file': 'sensetime-raccoon-opc-macao-launch-2.webp',
+              'after': 3,
+              'caption': {'zh-TW': '嘉賓致辭', 'zh-CN': '嘉宾致辞', 'en': 'Guest address', 'pt': 'Discurso de convidado'}},
+             {'file': 'sensetime-raccoon-opc-macao-launch-3.webp',
+              'after': 6,
+              'caption': {'zh-TW': '商湯科技分別與學會及海易通達簽署合作協議',
+                          'zh-CN': '商汤科技分别与学会及海易通达签署合作协议',
+                          'en': 'SenseTime signs cooperation agreements with the association and NexMatrix',
+                          'pt': 'A SenseTime assina acordos de cooperação com a associação e a NexMatrix'}},
+             {'file': 'sensetime-raccoon-opc-macao-launch-4.webp',
+              'after': 8,
+              'caption': {'zh-TW': '生態共建夥伴分享環節',
+                          'zh-CN': '生态共建伙伴分享环节',
+                          'en': "Ecosystem partners' sharing session",
+                          'pt': 'Sessão de partilha dos parceiros do ecossistema'}}]},
+ {'slug': 'scent-of-macao-ich-gift-box-launch',
+  'date': '2026-12-02',
+  'category': {'zh-TW': '學會動態', 'zh-CN': '学会动态', 'en': 'Association News', 'pt': 'Notícias da Associação'},
+  'title': {'zh-TW': '「聞香識澳門」非遺文創禮盒正式發佈',
+            'zh-CN': '「闻香识澳门」非遗文创礼盒正式发布',
+            'en': '"Scent of Macao" Intangible Cultural Heritage Creative Gift Boxes Officially Launched',
+            'pt': 'Lançamento Oficial das Coleções Criativas de Património Cultural Imaterial «Conhecer Macau pelo '
+                  'Aroma»'},
+  'excerpt': {'zh-TW': '由學會主辦、文化發展基金資助的「聞香識澳門」非遺文創產品新聞發佈會舉行，推出以六項澳門信俗類非遺為創作源泉的六款主題禮盒，系列產品將於明年初陸續上市。',
+              'zh-CN': '由学会主办、文化发展基金资助的「闻香识澳门」非遗文创产品新闻发布会举行，推出以六项澳门信俗类非遗为创作源泉的六款主题礼盒，系列产品将于明年初陆续上市。',
+              'en': 'The launch event for the "Scent of Macao" intangible cultural heritage creative products, hosted '
+                    'by MFTEDA and funded by the Cultural Development Fund, unveiled six themed gift boxes inspired by '
+                    "six of Macao's ICH belief-and-custom items; the series will go on sale early next year.",
+              'pt': 'O evento de lançamento dos produtos criativos de património cultural imaterial «Conhecer Macau '
+                    'pelo Aroma», organizado pela MFTEDA e financiado pelo Fundo de Desenvolvimento da Cultura, '
+                    'apresentou seis coleções temáticas inspiradas em seis costumes e crenças do património imaterial '
+                    'de Macau; a série chegará ao mercado no início do próximo ano.'},
+  'source': {'name': {'zh-TW': 'MFTEDA微信公眾號',
+                      'zh-CN': 'MFTEDA微信公众号',
+                      'en': 'MFTEDA WeChat Official Account',
+                      'pt': 'Conta Oficial do WeChat da MFTEDA'},
+             'url': 'https://mp.weixin.qq.com/s/4V-Acm_iPYKNNtENBnXW5A'},
+  'body': {'zh-TW': ['由澳門財經科技與教育發展學會主辦、澳門特區政府文化發展基金資助的「聞香識澳門」非遺文創產品新聞發佈會，於11月30日下午3時假澳門中國與葡語國家商貿合作服務平台B1層會議廳隆重舉行。本次活動以澳門非物質文化遺產為核心元素，推出融合傳統香文化與現代設計理念的創意禮盒系列，旨在通過文創產品傳承弘揚澳門獨特的信俗文化，推動澳門文化產業創新發展，為澳門經濟適度多元發展注入新動力。',
+                     '澳門哪吒信俗國家級代表性傳承人、大三巴哪吒廟值理會會長葉達，澳門城市大學人文社會科學學院副院長王忠教授，澳門財經科技與教育發展學會會長楊誠，大三巴哪吒廟值理會青年部理事長郭柏妤，澳門理工大學博彩旅遊教學及研究中心副主任蕭宇寧，澳門城市大學商學院副院長田一輝，澳門聖若瑟大學健康及環境科學學院助理教授盧子健，澳門影視傳播協進會理事長謝謙先生，澳門華夏青年會會長承冬書和「聞香識澳門」項目主創團隊指導老師韓婧怡博士等多位文化界、學術界及傳媒界嘉賓親臨主禮，共同見證澳門非遺文創產業的又一新成果。',
+                     '王忠副院長從學術與產業視角點評，認為項目在文化轉譯、產品體系與產業邏輯三方面均有突破，是「文化有根、產品有魂、產業有路」的示範項目，為澳門建設「以中華文化為主流、多元文化共存的交流合作基地」提供了生動實踐。',
+                     '郭柏妤表示，從小守護哪吒廟，最深切的體會是非遺必須「活」在當下。透過產品創新設計讓信俗文化走出廟堂、走入千家萬戶，是對非遺活態傳承的最好詮釋，並表示年輕一代應接續薪火，讓香火永不熄滅。',
+                     '楊誠會長致辭時表示，澳門作為中西方文化交流的重要窗口，擁有豐富的非物質文化遺產資源，「聞香識澳門」項目實現了從「燒香」到「看香、聞香、品香」的時尚消費升級。透過文創產品的日常化、生活化傳播，有效打破了非遺文化與大眾尤其是年輕群體之間的距離感，極大提升了非遺文化的傳播效能與社會影響力。',
+                     '發佈會上，項目策劃團隊主創韓婧怡博士詳細展示了六款主題禮盒的成品與設計概念，講解創作背景、品類特色與文化內涵。她表示，「聞香識澳門」以澳門媽祖信俗、哪吒信俗、土地信俗、觀音誕、北帝誕、佛誕節六項信俗類非物質文化遺產為創作源泉，圍繞六項信俗主題設計六款禮盒，涵蓋線香、香牌、香珠、擺件、紅包、書籤六大品類，旨在讓非遺走出名錄、走進生活。每款禮盒均圍繞特定非遺項目的文化符號進行系統化設計，從色彩運用到圖案雕刻，從材質選擇到功能配置，充分體現了對傳統文化的尊重與創新轉化，讓使用者在聞香、品香、用香的過程中，潛移默化地認識澳門、理解澳門非遺傳承的力量。',
+                     '活動上還舉行了產品贈送儀式，據悉，「聞香識澳門」系列禮盒將於明年初陸續上市，未來更將結合非遺研學體驗，讓市民與旅客「聞香識澳門」，以一縷馨香認識澳門、愛上澳門。'],
+           'zh-CN': ['由澳门财经科技与教育发展学会主办、澳门特区政府文化发展基金资助的「闻香识澳门」非遗文创产品新闻发布会，于11月30日下午3时假澳门中国与葡语国家商贸合作服务平台B1层会议厅隆重举行。本次活动以澳门非物质文化遗产为核心元素，推出融合传统香文化与现代设计理念的创意礼盒系列，旨在通过文创产品传承弘扬澳门独特的信俗文化，推动澳门文化产业创新发展，为澳门经济适度多元发展注入新动力。',
+                     '澳门哪吒信俗国家级代表性传承人、大三巴哪吒庙值理会会长叶达，澳门城市大学人文社会科学学院副院长王忠教授，澳门财经科技与教育发展学会会长杨诚，大三巴哪吒庙值理会青年部理事长郭柏妤，澳门理工大学博彩旅游教学及研究中心副主任萧宇宁，澳门城市大学商学院副院长田一辉，澳门圣若瑟大学健康及环境科学学院助理教授卢子健，澳门影视传播协进会理事长谢谦先生，澳门华夏青年会会长承冬书和「闻香识澳门」项目主创团队指导老师韩婧怡博士等多位文化界、学术界及传媒界嘉宾亲临主礼，共同见证澳门非遗文创产业的又一新成果。',
+                     '王忠副院长从学术与产业视角点评，认为项目在文化转译、产品体系与产业逻辑三方面均有突破，是「文化有根、产品有魂、产业有路」的示范项目，为澳门建设「以中华文化为主流、多元文化共存的交流合作基地」提供了生动实践。',
+                     '郭柏妤表示，从小守护哪吒庙，最深切的体会是非遗必须「活」在当下。透过产品创新设计让信俗文化走出庙堂、走入千家万户，是对非遗活态传承的最好诠释，并表示年轻一代应接续薪火，让香火永不熄灭。',
+                     '杨诚会长致辞时表示，澳门作为中西方文化交流的重要窗口，拥有丰富的非物质文化遗产资源，「闻香识澳门」项目实现了从「烧香」到「看香、闻香、品香」的时尚消费升级。透过文创产品的日常化、生活化传播，有效打破了非遗文化与大众尤其是年轻群体之间的距离感，极大提升了非遗文化的传播效能与社会影响力。',
+                     '发布会上，项目策划团队主创韩婧怡博士详细展示了六款主题礼盒的成品与设计概念，讲解创作背景、品类特色与文化内涵。她表示，「闻香识澳门」以澳门妈祖信俗、哪吒信俗、土地信俗、观音诞、北帝诞、佛诞节六项信俗类非物质文化遗产为创作源泉，围绕六项信俗主题设计六款礼盒，涵盖线香、香牌、香珠、摆件、红包、书签六大品类，旨在让非遗走出名录、走进生活。每款礼盒均围绕特定非遗项目的文化符号进行系统化设计，从色彩运用到图案雕刻，从材质选择到功能配置，充分体现了对传统文化的尊重与创新转化，让使用者在闻香、品香、用香的过程中，潜移默化地认识澳门、理解澳门非遗传承的力量。',
+                     '活动上还举行了产品赠送仪式，据悉，「闻香识澳门」系列礼盒将于明年初陆续上市，未来更将结合非遗研学体验，让市民与旅客「闻香识澳门」，以一缕馨香认识澳门、爱上澳门。'],
+           'en': ['The launch event for the "Scent of Macao" intangible cultural heritage creative products—hosted by '
+                  'the Macao Financial Technology and Education Development Association and funded by the Macao SAR '
+                  "Government's Cultural Development Fund—was held at 3 p.m. on 30 November at the B1 Conference Hall "
+                  'of the China–Portuguese-speaking Countries Commercial and Trade Cooperation Service Platform '
+                  "Complex in Macao. Centered on Macao's intangible cultural heritage, the event unveiled a creative "
+                  'gift box series blending traditional incense culture with modern design, aiming to carry forward '
+                  "Macao's unique belief-and-custom culture through cultural and creative products, to drive the "
+                  "innovative development of Macao's cultural industries and to inject fresh momentum into the "
+                  "appropriate diversification of Macao's economy.",
+                  "Guests officiating at the ceremony included Ip Tat, national-level representative bearer of Macao's "
+                  'Na Tcha belief and custom and President of the Na Tcha Temple Association of the Ruins of St. '
+                  "Paul's; Professor Wang Zhong, Associate Dean of the Faculty of Humanities and Social Sciences at "
+                  'the City University of Macao; Yang Cheng, President of the association; Kwok Pak Yu, Chair of the '
+                  'Youth Division of the Na Tcha Temple Association; Xiao Yuning, Deputy Director of the Gaming and '
+                  'Tourism Teaching and Research Centre at Macao Polytechnic University; Tian Yihui, Associate Dean of '
+                  'the Faculty of Business at the City University of Macao; Lou Tsz Kin, Assistant Professor at the '
+                  'Faculty of Health and Environmental Sciences of the University of Saint Joseph; Tse Him, President '
+                  'of the Macao Film and Television Promotion Association; Cheng Dong Shu, President of the Macao '
+                  'Huaxia Youth Association; and Dr. Han Jingyi, mentor of the "Scent of Macao" creative team—figures '
+                  "from the cultural, academic and media communities who witnessed a new achievement of Macao's ICH "
+                  'cultural and creative industries.',
+                  'Associate Dean Wang Zhong commented from academic and industrial perspectives that the project '
+                  'breaks new ground in cultural translation, product system and industrial logic, calling it a model '
+                  'project where "culture has roots, products have soul and industry has a path", and a vivid practice '
+                  'for building Macao into "a base for exchange and cooperation in which Chinese culture is the '
+                  'mainstream and diverse cultures coexist".',
+                  'Kwok Pak Yu said that having safeguarded the Na Tcha Temple since childhood, her deepest lesson is '
+                  'that intangible heritage must stay "alive" in the present. Letting belief-and-custom culture leave '
+                  'the temple and enter thousands of households through innovative product design is the best '
+                  'interpretation of living ICH transmission, and the younger generation should carry the torch so '
+                  'that the incense fire never dies.',
+                  'In his address, President Yang Cheng said that Macao, as an important window of Chinese–Western '
+                  'cultural exchange, is rich in intangible cultural heritage resources. The "Scent of Macao" project '
+                  'achieves a fashionable consumption upgrade from "burning incense" to "viewing, smelling and '
+                  'appreciating incense". Through the everyday, lifestyle-oriented spread of cultural and creative '
+                  'products, it effectively closes the distance between ICH culture and the public—especially young '
+                  'people—greatly enhancing the reach and social influence of ICH culture.',
+                  "At the launch, Dr. Han Jingyi, the project's lead creator, presented the six themed gift boxes in "
+                  'detail, explaining their creative backgrounds, category features and cultural connotations. "Scent '
+                  'of Macao", she said, draws on six ICH belief-and-custom items of Macao—the Mazu belief and custom, '
+                  'the Na Tcha belief and custom, the Tou Tei (Earth God) belief and custom, the Feast of Kun Iam, the '
+                  'Feast of Pak Tai and the Feast of Buddha—designing six gift boxes around these themes and covering '
+                  'six product categories: incense sticks, incense plaques, incense beads, ornaments, red packets and '
+                  'bookmarks, with the aim of taking ICH out of the register and into daily life. Each gift box is '
+                  'systematically designed around the cultural symbols of its ICH item—from colour palette to engraved '
+                  'motifs, from material selection to functional configuration—fully reflecting respect for '
+                  'traditional culture and its innovative transformation, so that users, in smelling, appreciating and '
+                  'using incense, come imperceptibly to know Macao and to understand the strength of its ICH '
+                  'transmission.',
+                  'A product gifting ceremony was also held at the event. The "Scent of Macao" gift box series will be '
+                  'released successively early next year, and will in future be combined with ICH study-tour '
+                  'experiences, inviting residents and visitors alike to "know Macao by its scent"—to discover Macao, '
+                  'and to fall in love with it, through a wisp of fragrance.'],
+           'pt': ['O evento de lançamento dos produtos criativos de património cultural imaterial «Conhecer Macau pelo '
+                  'Aroma», organizado pela Associação de Desenvolvimento de Finanças, Tecnologia e Educação de Macau e '
+                  'financiado pelo Fundo de Desenvolvimento da Cultura do Governo da RAEM, realizou-se pelas 15h00 do '
+                  'dia 30 de novembro na sala de conferências do piso B1 do Complexo da Plataforma de Serviços de '
+                  'Cooperação Comercial entre a China e os Países de Língua Portuguesa. Tendo como elemento central o '
+                  'património cultural imaterial de Macau, o evento apresentou uma série de coleções criativas que '
+                  'fundem a cultura tradicional do incenso com conceitos de design moderno, com o objetivo de '
+                  'transmitir e difundir a cultura singular dos costumes e crenças de Macau através de produtos '
+                  'culturais e criativos, impulsionar o desenvolvimento inovador das indústrias culturais de Macau e '
+                  'injetar novo dinamismo na diversificação adequada da economia.',
+                  'Presidiram à cerimónia Ip Tat, detentor representativo de nível nacional do costume e crença de Na '
+                  'Tcha de Macau e presidente da Associação do Templo de Na Tcha das Ruínas de São Paulo; o Prof. Wang '
+                  'Zhong, vice-decano da Faculdade de Ciências Humanas e Sociais da Universidade da Cidade de Macau; '
+                  'Yang Cheng, presidente da associação; Kwok Pak Yu, presidente da divisão juvenil da Associação do '
+                  'Templo de Na Tcha; Xiao Yuning, subdirector do Centro de Ensino e Investigação em Jogos e Turismo '
+                  'da Universidade Politécnica de Macau; Tian Yihui, vice-decano da Faculdade de Gestão da '
+                  'Universidade da Cidade de Macau; Lou Tsz Kin, professor auxiliar da Faculdade de Ciências da Saúde '
+                  'e do Ambiente da Universidade de São José; Tse Him, presidente da Associação de Promoção de Cinema '
+                  'e Televisão de Macau; Cheng Dong Shu, presidente da Associação da Juventude Huaxia de Macau; e a '
+                  'Dra. Han Jingyi, mentora da equipa criadora do projeto «Conhecer Macau pelo Aroma» — personalidades '
+                  'das áreas da cultura, da academia e dos meios de comunicação que testemunharam mais um fruto das '
+                  'indústrias culturais e criativas do património imaterial de Macau.',
+                  'O vice-decano Wang Zhong comentou, numa perspetiva académica e industrial, que o projeto inova na '
+                  'tradução cultural, no sistema de produtos e na lógica industrial, constituindo um projeto-modelo em '
+                  'que «a cultura tem raízes, o produto tem alma e a indústria tem caminho», e uma prática viva para a '
+                  'construção de Macau como «base de intercâmbio e cooperação em que a cultura chinesa é a corrente '
+                  'principal e diversas culturas coexistem».',
+                  'Kwok Pak Yu afirmou que, tendo guardado o Templo de Na Tcha desde a infância, a lição mais profunda '
+                  'é a de que o património imaterial tem de permanecer «vivo» no presente. Fazer a cultura dos '
+                  'costumes e crenças sair do templo e entrar em milhares de lares através do design inovador de '
+                  'produtos é a melhor interpretação da transmissão viva do património imaterial, e a jovem geração '
+                  'deve receber o testemunho para que o fogo do incenso nunca se apague.',
+                  'No seu discurso, o presidente Yang Cheng afirmou que Macau, enquanto janela importante do '
+                  'intercâmbio cultural entre a China e o Ocidente, possui ricos recursos de património cultural '
+                  'imaterial. O projeto «Conhecer Macau pelo Aroma» realiza uma atualização de consumo elegante: de '
+                  '«queimar incenso» para «ver, cheirar e apreciar o incenso». Através da difusão quotidiana e próxima '
+                  'da vida dos produtos culturais e criativos, quebra-se eficazmente a distância entre a cultura '
+                  'imaterial e o público — em especial os jovens — elevando grandemente a eficácia de comunicação e a '
+                  'influência social do património imaterial.',
+                  'No evento, a Dra. Han Jingyi, principal criadora do projeto, apresentou em detalhe as seis coleções '
+                  'temáticas, explicando os antecedentes de criação, as características de cada categoria e os '
+                  'conteúdos culturais. «Conhecer Macau pelo Aroma», afirmou, inspira-se em seis costumes e crenças do '
+                  'património imaterial de Macau — o costume e crença de A-Má, o costume e crença de Na Tcha, o '
+                  'costume e crença de Tou Tei (Deus da Terra), a Festa de Kun Iam, a Festa de Pak Tai e a Festa do '
+                  'Buda —, tendo sido concebidas seis coleções em torno destes temas, abrangendo seis categorias de '
+                  'produtos: incenso em varetas, placas de incenso, contas de incenso, peças decorativas, envelopes '
+                  'vermelhos e marcadores de livros, com o objetivo de fazer o património imaterial sair das listas e '
+                  'entrar na vida. Cada coleção é sistematicamente concebida em torno dos símbolos culturais do '
+                  'respetivo item — da paleta de cores aos motivos gravados, da escolha dos materiais à configuração '
+                  'funcional —, refletindo plenamente o respeito pela cultura tradicional e a sua transformação '
+                  'inovadora, de modo que quem utiliza, ao cheirar, apreciar e usar o incenso, conheça de forma '
+                  'gradual Macau e compreenda a força da transmissão do seu património imaterial.',
+                  'O evento incluiu ainda uma cerimónia de oferta de produtos. A série «Conhecer Macau pelo Aroma» '
+                  'chegará ao mercado sucessivamente no início do próximo ano e será futuramente combinada com '
+                  'experiências de estudo do património imaterial, convidando residentes e visitantes a «conhecer '
+                  'Macau pelo aroma» — a descobrir Macau e a apaixonar-se por ela através de um fio de fragrância.']},
+  'images': [{'file': 'scent-of-macao-ich-gift-box-launch-1.webp',
+              'after': 1,
+              'caption': {'zh-TW': '「聞香識澳門」非遺文創產品新聞發佈會剪綵儀式',
+                          'zh-CN': '「闻香识澳门」非遗文创产品新闻发布会剪彩仪式',
+                          'en': 'Ribbon-cutting at the "Scent of Macao" ICH creative products launch',
+                          'pt': 'Corte da fita no lançamento dos produtos criativos «Conhecer Macau pelo Aroma»'}},
+             {'file': 'scent-of-macao-ich-gift-box-launch-2.webp',
+              'after': 2,
+              'caption': {'zh-TW': '主禮嘉賓展示主題禮盒',
+                          'zh-CN': '主礼嘉宾展示主题礼盒',
+                          'en': 'Officiating guests presenting a themed gift box',
+                          'pt': 'Convidados de honra apresentam uma coleção temática'}},
+             {'file': 'scent-of-macao-ich-gift-box-launch-3.webp',
+              'after': 6,
+              'caption': {'zh-TW': '項目主創韓婧怡博士介紹六款主題禮盒',
+                          'zh-CN': '项目主创韩婧怡博士介绍六款主题礼盒',
+                          'en': 'Dr. Han Jingyi, lead creator of the project, presents the six themed gift boxes',
+                          'pt': 'A Dra. Han Jingyi, principal criadora do projeto, apresenta as seis coleções '
+                                'temáticas'}},
+             {'file': 'scent-of-macao-ich-gift-box-launch-4.webp',
+              'after': 7,
+              'caption': {'zh-TW': '六款主題禮盒於發佈會現場陳列',
+                          'zh-CN': '六款主题礼盒于发布会现场陈列',
+                          'en': 'The six themed gift boxes on display at the launch',
+                          'pt': 'As seis coleções temáticas expostas no evento de lançamento'}}]},
+ {'slug': 'talent-development-committee-visit',
+  'date': '2026-12-05',
+  'category': {'zh-TW': '學會動態', 'zh-CN': '学会动态', 'en': 'Association News', 'pt': 'Notícias da Associação'},
+  'title': {'zh-TW': '拜訪人才發展委員會\u3000共商人才引進與培育新路徑',
+            'zh-CN': '拜访人才发展委员会\u3000共商人才引进与培育新路径',
+            'en': 'MFTEDA Visits the Talent Development Committee to Discuss New Paths for Talent Recruitment and '
+                  'Cultivation',
+            'pt': 'MFTEDA Visita a Comissão de Desenvolvimento de Talentos para Discutir Novos Caminhos de Atração e '
+                  'Formação de Talentos'},
+  'excerpt': {'zh-TW': '學會一行拜訪澳門人才發展委員會，圍繞專業人才認定、柔性引才及人才評分制度深入交流，並提出三點建設性意見，助力澳門建設高水平人才高地。',
+              'zh-CN': '学会一行拜访澳门人才发展委员会，围绕专业人才认定、柔性引才及人才评分制度深入交流，并提出三点建设性意见，助力澳门建设高水平人才高地。',
+              'en': "An MFTEDA delegation visited Macao's Talent Development Committee for in-depth exchanges on "
+                    'professional talent accreditation, flexible recruitment and the talent scoring system, putting '
+                    'forward three constructive proposals to help Macao build itself into a high-level talent hub.',
+              'pt': 'Uma delegação da MFTEDA visitou a Comissão de Desenvolvimento de Talentos de Macau para '
+                    'intercâmbios aprofundados sobre o reconhecimento de talentos profissionais, a atração flexível de '
+                    'talentos e o sistema de pontuação, apresentando três propostas construtivas para ajudar Macau a '
+                    'construir-se como um centro de talentos de alto nível.'},
+  'source': {'name': {'zh-TW': 'MFTEDA微信公眾號',
+                      'zh-CN': 'MFTEDA微信公众号',
+                      'en': 'MFTEDA WeChat Official Account',
+                      'pt': 'Conta Oficial do WeChat da MFTEDA'},
+             'url': 'https://mp.weixin.qq.com/s/ul0CbYTtBeOi5CTPl8u_fA'},
+  'body': {'zh-TW': ['日前，澳門財經科技與教育發展學會會長楊誠、顧問蕭宇寧、副會長田一輝、理事長宋薇及副會長級單位澳門海易通達科技有限公司總經理韓婧怡一行拜訪澳門人才發展委員會，獲人才委職務主管陳德銘熱情接待。雙方圍繞專業人才認定、柔性引才及人才評分制度等議題進行了深入交流。',
+                     '楊誠會長表示，學會長期致力於推動澳門財經、科技與教育領域的融合發展，人才是三業並進的核心支撐。學會願發揮橋樑紐帶作用，積極配合特區政府人才政策，反映業界聲音，為澳門經濟適度多元發展儲備和輸送專業人才。',
+                     '陳德銘主管對學會一行到訪表示歡迎，充分肯定學會在專業人才培養方面所作的努力，並介紹了目前人才遴選工作和即將開始的第四期人才引進工作的相關情況。',
+                     '雙方特別以副會長級單位澳門海易通達科技有限公司在出海過程中遇到的實際問題進行了探討，就人才引入的隱性卡點進行了梳理，為進一步落實出海企業人才「落地澳門、服務澳門」的願景建言獻策。',
+                     '雙方一致表示，希望共同推動建立澳門人才引進制度的良好社會輿論氛圍，樹立成功案例的典型性事件，加大社會各界對澳門人才引進制度的了解與認同。',
+                     '學會結合行業調研與實際需求，提出三點建設性意見：一是建議將OPC等級資格認證等AI人工智能證書等納入人才認定體系，不斷拓寬人才評價維度；二是完善柔性引才機制，為出海企業緊缺的高層次人才提供更彈性、多元的合作與工作安排；三是在新一輪人才評分制度中，對服務澳門企業「走出去」的國際化、複合型人才給予適當支持，同時推動本地高校與出海企業加強人才聯合培養，形成「引育並舉」的長效機制。',
+                     '會談氣氛融洽，雙方約定建立常態化溝通機制，共同為澳門建設高水平人才高地貢獻力量。'],
+           'zh-CN': ['日前，澳门财经科技与教育发展学会会长杨诚、顾问萧宇宁、副会长田一辉、理事长宋薇及副会长级单位澳门海易通达科技有限公司总经理韩婧怡一行拜访澳门人才发展委员会，获人才委职务主管陈德铭热情接待。双方围绕专业人才认定、柔性引才及人才评分制度等议题进行了深入交流。',
+                     '杨诚会长表示，学会长期致力于推动澳门财经、科技与教育领域的融合发展，人才是三业并进的核心支撑。学会愿发挥桥梁纽带作用，积极配合特区政府人才政策，反映业界声音，为澳门经济适度多元发展储备和输送专业人才。',
+                     '陈德铭主管对学会一行到访表示欢迎，充分肯定学会在专业人才培养方面所作的努力，并介绍了目前人才遴选工作和即将开始的第四期人才引进工作的相关情况。',
+                     '双方特别以副会长级单位澳门海易通达科技有限公司在出海过程中遇到的实际问题进行了探讨，就人才引入的隐性卡点进行了梳理，为进一步落实出海企业人才「落地澳门、服务澳门」的愿景建言献策。',
+                     '双方一致表示，希望共同推动建立澳门人才引进制度的良好社会舆论氛围，树立成功案例的典型性事件，加大社会各界对澳门人才引进制度的了解与认同。',
+                     '学会结合行业调研与实际需求，提出三点建设性意见：一是建议将OPC等级资格认证等AI人工智能证书等纳入人才认定体系，不断拓宽人才评价维度；二是完善柔性引才机制，为出海企业紧缺的高层次人才提供更弹性、多元的合作与工作安排；三是在新一轮人才评分制度中，对服务澳门企业「走出去」的国际化、复合型人才给予适当支持，同时推动本地高校与出海企业加强人才联合培养，形成「引育并举」的长效机制。',
+                     '会谈气氛融洽，双方约定建立常态化沟通机制，共同为澳门建设高水平人才高地贡献力量。'],
+           'en': ['Recently, a delegation of the Macao Financial Technology and Education Development '
+                  'Association—President Yang Cheng, Adviser Xiao Yuning, Vice-President Tian Yihui, Secretary-General '
+                  'Song Wei, and Han Jingyi, General Manager of vice-president-level member Macao NexMatrix Technology '
+                  "Co., Ltd.—visited Macao's Talent Development Committee and was warmly received by Chan Tak Meng, "
+                  'head of division at the Committee. The two sides held in-depth exchanges on professional talent '
+                  'accreditation, flexible talent recruitment and the talent scoring system.',
+                  'President Yang Cheng said that the association has long been committed to the integrated '
+                  "development of Macao's finance, technology and education sectors, with talent as the core support "
+                  'for all three. The association is ready to play its bridging role, actively support the SAR '
+                  "government's talent policies, convey the voice of industry, and build up and supply professional "
+                  "talent for the appropriate diversification of Macao's economy.",
+                  "Mr. Chan welcomed the delegation, fully affirmed the association's efforts in cultivating "
+                  'professional talent, and briefed the visitors on the current talent selection work and the '
+                  'forthcoming fourth phase of the talent admission programme.',
+                  'The two sides discussed in particular the practical problems encountered by vice-president-level '
+                  'member Macao NexMatrix Technology Co., Ltd. in its overseas expansion, mapping out hidden '
+                  'chokepoints in talent introduction and offering suggestions to further realise the vision of '
+                  'overseas-expansion talent "landing in Macao and serving Macao".',
+                  "Both sides agreed on the wish to jointly foster a favourable public opinion environment for Macao's "
+                  "talent admission system, establish exemplary success stories, and deepen all sectors of society's "
+                  'understanding of and identification with the system.',
+                  'Drawing on industry research and actual demand, the association put forward three constructive '
+                  'proposals: first, to incorporate AI-related credentials such as OPC grade certification into the '
+                  'talent accreditation system, continuously broadening the dimensions of talent evaluation; second, '
+                  'to improve flexible recruitment mechanisms, offering high-level professionals urgently needed by '
+                  'outward-looking enterprises more flexible and diverse forms of cooperation and work arrangements; '
+                  'and third, in the new round of the talent scoring system, to give appropriate support to '
+                  'internationalised, compound talent serving Macao enterprises\' "going global", while promoting '
+                  'stronger joint talent cultivation between local universities and overseas-expanding enterprises, '
+                  'forming a long-term mechanism of "recruitment and cultivation in parallel".',
+                  'The meeting proceeded in a cordial atmosphere. The two sides agreed to establish a standing '
+                  'communication mechanism and to work together to help Macao build itself into a high-level talent '
+                  'hub.'],
+           'pt': ['Recentemente, uma delegação da Associação de Desenvolvimento de Finanças, Tecnologia e Educação de '
+                  'Macau — composta pelo presidente Yang Cheng, pelo consultor Xiao Yuning, pelo vice-presidente Tian '
+                  'Yihui, pela secretária-geral Song Wei e por Han Jingyi, diretora-geral da Macao NexMatrix '
+                  'Technology Co., Ltd., membro ao nível de vice-presidente — visitou a Comissão de Desenvolvimento de '
+                  'Talentos de Macau, tendo sido calorosamente recebida por Chan Tak Meng, chefe de divisão da '
+                  'Comissão. As duas partes mantiveram intercâmbios aprofundados sobre o reconhecimento de talentos '
+                  'profissionais, a atração flexível de talentos e o sistema de pontuação de talentos.',
+                  'O presidente Yang Cheng afirmou que a associação se dedica há muito ao desenvolvimento integrado '
+                  'das áreas das finanças, da tecnologia e da educação de Macau, sendo o talento o suporte central do '
+                  'avanço conjunto destas três frentes. A associação está disponível para desempenhar o seu papel de '
+                  'ponte, apoiando ativamente as políticas de talentos do Governo da RAEM, fazendo ouvir a voz do '
+                  'setor e formando e disponibilizando talentos profissionais para a diversificação adequada da '
+                  'economia de Macau.',
+                  'Chan Tak Meng saudou a visita da delegação, reconheceu plenamente os esforços da associação na '
+                  'formação de talentos profissionais e apresentou o estado atual dos trabalhos de seleção de talentos '
+                  'e da quarta fase do programa de admissão de talentos, prestes a iniciar-se.',
+                  'As duas partes debruçaram-se em particular sobre os problemas concretos encontrados pela Macao '
+                  'NexMatrix Technology Co., Ltd., membro ao nível de vice-presidente, no seu processo de '
+                  'internacionalização, identificando os obstáculos ocultos na introdução de talentos e apresentando '
+                  'sugestões para concretizar a visão de que os talentos das empresas em expansão internacional «se '
+                  'fixem em Macau e sirvam Macau».',
+                  'Ambas as partes manifestaram a vontade comum de promover um ambiente de opinião pública favorável '
+                  'ao sistema de admissão de talentos de Macau, estabelecendo casos de sucesso exemplares e reforçando '
+                  'a compreensão e o reconhecimento do sistema por todos os setores da sociedade.',
+                  'Com base em estudos do setor e nas necessidades reais, a associação apresentou três propostas '
+                  'construtivas: primeiro, integrar credenciais de IA, como a certificação de níveis OPC, no sistema '
+                  'de reconhecimento de talentos, alargando continuamente as dimensões de avaliação; segundo, '
+                  'aperfeiçoar os mecanismos de atração flexível, oferecendo aos talentos de alto nível escassos nas '
+                  'empresas em internacionalização formas de cooperação e modalidades de trabalho mais flexíveis e '
+                  'diversificadas; e terceiro, na nova ronda do sistema de pontuação de talentos, conceder apoio '
+                  'adequado aos talentos internacionalizados e versáteis que servem a expansão externa das empresas de '
+                  'Macau, promovendo em simultâneo uma formação conjunta de talentos mais estreita entre as '
+                  'universidades locais e as empresas em expansão, de modo a criar um mecanismo duradouro de «atração '
+                  'e formação em paralelo».',
+                  'A reunião decorreu num ambiente cordial. As duas partes acordaram estabelecer um mecanismo de '
+                  'comunicação permanente e trabalhar em conjunto para ajudar Macau a construir-se como um centro de '
+                  'talentos de alto nível.']},
+  'images': [{'file': 'talent-development-committee-visit-1.webp',
+              'after': 1,
+              'caption': {'zh-TW': '學會一行拜訪澳門人才發展委員會',
+                          'zh-CN': '学会一行拜访澳门人才发展委员会',
+                          'en': "The MFTEDA delegation visits Macao's Talent Development Committee",
+                          'pt': 'A delegação da MFTEDA visita a Comissão de Desenvolvimento de Talentos de Macau'}}]}]
 
 OPED_HUMANITIES = {'slug': 'humanities-economy-macao-culture-business',
  'date': '2026-09-10',
