@@ -677,7 +677,7 @@ def render_research(lang):
 def render_projects(lang):
     pj = I18N[lang]['projects']
     # 按年份降序（近→遠）排列時間線
-    projects = sorted((pj[f'project{i}'] for i in range(1, 4)),
+    projects = sorted((pj[f'project{i}'] for i in range(1, 5)),
                       key=lambda p: int(p['year']), reverse=True)
     items = ''.join(f'''
       <div class="timeline-item reveal">
