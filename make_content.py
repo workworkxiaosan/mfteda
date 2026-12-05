@@ -17,6 +17,25 @@ for code, label in {"zh-TW": "新聞動態", "zh-CN": "新闻动态",
                     "en": "News", "pt": "Notícias"}.items():
     i18n[code]['nav']['news'] = label
 
+# 新增「會員登錄」導航頁（build.py PAGES 含 member，nav 需有對應鍵；fr/es 在 translations 覆寫層）
+for code, label in {"zh-TW": "會員登錄", "zh-CN": "会员登录",
+                    "en": "Member Login", "pt": "Login de Membros"}.items():
+    i18n[code]['nav']['member'] = label
+
+# 會員登錄頁文案（嵌入腳本 URL 在 build.py 的 MEMBER_LOGIN_JS 配置；未配置時顯示 notice）
+_MEMBER = {
+    "zh-TW": {"title": "會員登錄", "subtitle": "學會會員專屬服務入口，登錄後可使用會員各項專屬功能",
+              "notice": "會員登錄系統即將上線，敬請期待。如有查詢，請電郵至 MFTEDA@163.com。"},
+    "zh-CN": {"title": "会员登录", "subtitle": "学会会员专属服务入口，登录后可使用会员各项专属功能",
+              "notice": "会员登录系统即将上线，敬请期待。如有查询，请电邮至 MFTEDA@163.com。"},
+    "en": {"title": "Member Login", "subtitle": "Exclusive service portal for MFTEDA members — sign in to access member-only features",
+           "notice": "The member login system is launching soon. For enquiries, please email MFTEDA@163.com."},
+    "pt": {"title": "Login de Membros", "subtitle": "Portal exclusivo para membros da MFTEDA — inicie sessão para aceder às funcionalidades exclusivas",
+           "notice": "O sistema de login de membros será lançado em breve. Para questões, contacte MFTEDA@163.com."},
+}
+for _code, _val in _MEMBER.items():
+    i18n[_code]['member'] = _val
+
 # 招商政策數據（region: macao / hengqin；繁中為母本，其他語言為對應譯文）
 policies = [
     {"region": "macao", "year": "2025–2026",

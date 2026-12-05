@@ -71,7 +71,8 @@
         "partners": "合作夥伴",
         "contact": "聯繫我們",
         "policy": "招商政策",
-        "news": "新聞動態"
+        "news": "新聞動態",
+        "member": "會員登錄"
       },
       "hero": {
         "headline": "以研究驅動決策，讓澳門成為中國與葡語、西語、法語、\n「一帶一路」沿線國家和地區鏈接的橋樑",
@@ -274,6 +275,11 @@
         "partners": "合作夥伴",
         "copyright": "版權所有",
         "allRightsReserved": "保留所有權利"
+      },
+      "member": {
+        "title": "會員登錄",
+        "subtitle": "學會會員專屬服務入口，登錄後可使用會員各項專屬功能",
+        "notice": "會員登錄系統即將上線，敬請期待。如有查詢，請電郵至 MFTEDA@163.com。"
       }
     },
     "zh-CN": {
@@ -287,7 +293,8 @@
         "partners": "合作伙伴",
         "contact": "联系我们",
         "policy": "招商政策",
-        "news": "新闻动态"
+        "news": "新闻动态",
+        "member": "会员登录"
       },
       "hero": {
         "headline": "以研究驱动决策，让澳门成为中国与葡语、西语、法语、\n\"一带一路\"沿线国家和地区链接的桥梁",
@@ -490,6 +497,11 @@
         "partners": "合作伙伴",
         "copyright": "版权所有",
         "allRightsReserved": "保留所有权利"
+      },
+      "member": {
+        "title": "会员登录",
+        "subtitle": "学会会员专属服务入口，登录后可使用会员各项专属功能",
+        "notice": "会员登录系统即将上线，敬请期待。如有查询，请电邮至 MFTEDA@163.com。"
       }
     },
     "en": {
@@ -503,7 +515,8 @@
         "partners": "Partners",
         "contact": "Contact",
         "policy": "Investment Promotion Policies",
-        "news": "News"
+        "news": "News",
+        "member": "Member Login"
       },
       "hero": {
         "headline": "Research-driven policymaking: building Macao into a bridge between China and the Portuguese-, Spanish- and French-speaking countries\nand the countries and regions along the Belt and Road",
@@ -706,6 +719,11 @@
         "partners": "Partners",
         "copyright": "Copyright",
         "allRightsReserved": "All rights reserved"
+      },
+      "member": {
+        "title": "Member Login",
+        "subtitle": "Exclusive service portal for MFTEDA members — sign in to access member-only features",
+        "notice": "The member login system is launching soon. For enquiries, please email MFTEDA@163.com."
       }
     },
     "pt": {
@@ -719,7 +737,8 @@
         "partners": "Parceiros",
         "contact": "Contacto",
         "policy": "Políticas de Captação de Investimento",
-        "news": "Notícias"
+        "news": "Notícias",
+        "member": "Login de Membros"
       },
       "hero": {
         "headline": "Investigação ao serviço da decisão: Macau como ponte entre a China e os países de língua portuguesa, espanhola e francesa\ne os países e regiões ao longo da iniciativa «Uma Faixa, Uma Rota»",
@@ -922,6 +941,11 @@
         "partners": "Parceiros",
         "copyright": "Direitos de Autor",
         "allRightsReserved": "Todos os direitos reservados"
+      },
+      "member": {
+        "title": "Login de Membros",
+        "subtitle": "Portal exclusivo para membros da MFTEDA — inicie sessão para aceder às funcionalidades exclusivas",
+        "notice": "O sistema de login de membros será lançado em breve. Para questões, contacte MFTEDA@163.com."
       }
     },
     "es": {
@@ -935,7 +959,8 @@
         "partners": "Socios",
         "contact": "Contacto",
         "policy": "Políticas de Promoción de la Inversión",
-        "news": "Noticias"
+        "news": "Noticias",
+        "member": "Acceso de Miembros"
       },
       "hero": {
         "headline": "Que la investigación impulse la toma de decisiones, haciendo de Macao un puente que vincule a China con los países lusófonos, hispanohablantes y francófonos\ny con los países y regiones a lo largo de la «Franja y la Ruta»",
@@ -1138,6 +1163,11 @@
         "partners": "Socios",
         "copyright": "Derechos de Autor",
         "allRightsReserved": "Todos los derechos reservados"
+      },
+      "member": {
+        "title": "Acceso de Miembros",
+        "subtitle": "Portal exclusivo para miembros de la MFTEDA — inicie sesión para acceder a las funciones exclusivas",
+        "notice": "El sistema de acceso de miembros estará disponible próximamente. Para consultas, escriba a MFTEDA@163.com."
       }
     },
     "fr": {
@@ -1151,7 +1181,8 @@
         "partners": "Partenaires",
         "contact": "Contact",
         "policy": "Politiques d’investissement",
-        "news": "Actualités"
+        "news": "Actualités",
+        "member": "Connexion Membres"
       },
       "hero": {
         "headline": "La recherche au service de la décision : faire de Macao un pont entre la Chine et les pays de langue portugaise,\nespagnole et française, ainsi que les pays et régions le long de « la Ceinture et la Route »",
@@ -1354,6 +1385,11 @@
         "partners": "Partenaires",
         "copyright": "Droits d’auteur",
         "allRightsReserved": "Tous droits réservés"
+      },
+      "member": {
+        "title": "Connexion Membres",
+        "subtitle": "Portail réservé aux membres de la MFTEDA — connectez-vous pour accéder aux fonctionnalités exclusives",
+        "notice": "Le système de connexion des membres sera bientôt disponible. Pour toute question, écrivez à MFTEDA@163.com."
       }
     }
   },

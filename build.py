@@ -17,7 +17,12 @@ C = json.load(open(os.path.join(ROOT, 'content.json'), encoding='utf-8'))
 I18N = C['i18n']
 LANGS = [l['code'] for l in C['languages']]
 DEFAULT = C['default_lang']
-PAGES = ['index', 'about', 'research', 'projects', 'publications', 'insights', 'news', 'partners', 'policy', 'contact']
+PAGES = ['index', 'about', 'research', 'projects', 'publications', 'insights', 'news', 'partners', 'policy', 'contact', 'member']
+
+# 會員平台登錄嵌入（data-organization 由平台分配）。MEMBER_LOGIN_JS 配置後頁面自動啟用嵌入登錄框；
+# 留空時顯示「即將上線」提示，不輸出第三方腳本。
+MEMBER_LOGIN_JS = ''
+MEMBER_LOGIN_ORG = 'fintech-education'
 
 def esc(s): return html.escape(str(s), quote=True)
 
@@ -1114,11 +1119,29 @@ def render_contact(lang):
             'fr': "Contactez la MFTEDA pour la collaboration en recherche, les services de conseil et les partenariats stratégiques.", 'es': "Contacte con la MFTEDA para la colaboración en investigación, los servicios de consultoría y las alianzas estratégicas."}[lang]
     return page_shell('contact', lang, ct['title'], desc, body)
 
+# ---------------- 會員登錄 ----------------
+def render_member(lang):
+    mb = I18N[lang]['member']
+    if MEMBER_LOGIN_JS:
+        inner = ('<div id="yc-member-login"></div>\n'
+                 f'      <script src="{esc(MEMBER_LOGIN_JS)}" data-organization="{esc(MEMBER_LOGIN_ORG)}" defer></script>')
+    else:
+        inner = f'<p style="text-align:center;color:hsl(var(--muted-foreground));line-height:1.875;">{esc(mb["notice"])}</p>'
+    body = page_hero(lang, 'member') + f'''
+<section class="section-spacing">
+  <div class="container-institutional">
+    <div class="max-w-4 mx-auto institutional-card" style="padding:clamp(1.5rem,4vw,3rem);">
+      {inner}
+    </div>
+  </div>
+</section>'''
+    return page_shell('member', lang, mb['title'], mb['subtitle'], body)
+
 # ---------------- 構建 ----------------
 RENDERERS = {'index': render_index, 'about': render_about, 'research': render_research,
              'projects': render_projects, 'publications': render_publications,
              'insights': render_insights, 'news': render_news, 'partners': render_partners, 'policy': render_policy,
-             'contact': render_contact}
+             'contact': render_contact, 'member': render_member}
 
 def build():
     if os.path.exists(DIST): shutil.rmtree(DIST)

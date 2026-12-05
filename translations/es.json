@@ -11,7 +11,8 @@
         "partners": "Socios",
         "contact": "Contacto",
         "policy": "Políticas de Promoción de la Inversión",
-        "news": "Noticias"
+        "news": "Noticias",
+        "member": "Acceso de Miembros"
       },
       "hero": {
         "headline": "Que la investigación impulse la toma de decisiones, haciendo de Macao un puente que vincule a China con los países lusófonos, hispanohablantes y francófonos\ny con los países y regiones a lo largo de la «Franja y la Ruta»",
@@ -214,6 +215,11 @@
         "partners": "Socios",
         "copyright": "Derechos de Autor",
         "allRightsReserved": "Todos los derechos reservados"
+      },
+      "member": {
+        "title": "Acceso de Miembros",
+        "subtitle": "Portal exclusivo para miembros de la MFTEDA — inicie sesión para acceder a las funciones exclusivas",
+        "notice": "El sistema de acceso de miembros estará disponible próximamente. Para consultas, escriba a MFTEDA@163.com."
       }
     }
   },
